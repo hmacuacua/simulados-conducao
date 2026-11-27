@@ -1,0 +1,19 @@
+FORMATO DE CADA TESTE  (ficheiro teste-N.json, com 25 perguntas)
+
+{
+  "questions": [
+    {
+      "id": 1,
+      "question": "TEXTO DA PERGUNTA",
+      "image": "/images/questions/q001.jpg",
+      "options": ["Alternativa A", "Alternativa B", "Alternativa C"],
+      "correctAnswer": 1
+    }
+  ]
+}
+
+- "id": número único em TODAS as perguntas (não repetir entre testes).
+- "image": opcional. Se a pergunta não tem imagem, apaga a linha toda.
+- "correctAnswer": 1 = primeira alternativa, 2 = segunda, 3 = terceira...
+- Cuidado com as vírgulas: a última pergunta e a última alternativa NÃO levam vírgula no fim.
+- Para criar o Teste 6: copia teste-5.json, renomeia para teste-6.json e troca o conteúdo.

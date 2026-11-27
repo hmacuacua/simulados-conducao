@@ -1,0 +1,2 @@
+Coloca aqui as imagens das perguntas: q001.jpg, q002.png, etc.
+No ficheiro da pergunta escreve:  "image": "/images/questions/q001.jpg"
