@@ -2,253 +2,283 @@
   "questions": [
     {
       "id": 26,
-      "question": "[EXEMPLO] Pergunta 1 do Teste 2 - substituir pela pergunta real",
+      "question": "Em acidente de viação com vítima, deixar de prestar ou providenciar socorro, constitui contravenção:",
+      "image": "/images/questions/q026.jpg",
       "options": [
-        "Alternativa A (exemplo)",
-        "Alternativa B (exemplo)",
-        "Alternativa C (exemplo)"
+        "Leve.",
+        "Média.",
+        "Grave."
       ],
-      "correctAnswer": 1
+      "correctAnswer": 3
     },
     {
       "id": 27,
-      "question": "[EXEMPLO] Pergunta 2 do Teste 2 - substituir pela pergunta real",
+      "question": "O que indica o sinal?",
+      "image": "/images/questions/q027.jpg",
       "options": [
-        "Alternativa A (exemplo)",
-        "Alternativa B (exemplo)",
-        "Alternativa C (exemplo)"
+        "Fim da fila de trânsito à esquerda.",
+        "Fim da fila de trânsito à direita.",
+        "Convergência de filas de trânsito."
       ],
-      "correctAnswer": 2
+      "correctAnswer": 3
     },
     {
       "id": 28,
-      "question": "[EXEMPLO] Pergunta 3 do Teste 2 - substituir pela pergunta real",
+      "question": "Nos locais onde é proibido, a inversão do sentido de marcha:",
+      "image": "/images/questions/q028.jpg",
       "options": [
-        "Alternativa A (exemplo)",
-        "Alternativa B (exemplo)",
-        "Alternativa C (exemplo)"
-      ],
-      "correctAnswer": 3
-    },
-    {
-      "id": 29,
-      "question": "[EXEMPLO] Pergunta 4 do Teste 2 - substituir pela pergunta real",
-      "options": [
-        "Alternativa A (exemplo)",
-        "Alternativa B (exemplo)",
-        "Alternativa C (exemplo)"
+        "É contravenção punida com a multa de 1.000,00 Mt.",
+        "É contravenção punida com a multa de 500,00 Mt.",
+        "É contravenção punida com a multa de 2.000,00 Mt.",
+        "Não é considerada contravenção."
       ],
       "correctAnswer": 1
     },
     {
-      "id": 30,
-      "question": "[EXEMPLO] Pergunta 5 do Teste 2 - substituir pela pergunta real",
+      "id": 29,
+      "question": "O que é a força centrífuga?",
+      "image": "/images/questions/q029.jpg",
       "options": [
-        "Alternativa A (exemplo)",
-        "Alternativa B (exemplo)",
-        "Alternativa C (exemplo)"
+        "É a força aparente que “empurra” os veículos para o interior das curvas;",
+        "É a força aparente que “empurra” os veículos para o exterior das curvas",
+        "É a força aparente que trava os veículos nas curvas",
+        "Uma força que só ocorre quando o veículo vai em linha recta."
       ],
       "correctAnswer": 2
     },
     {
-      "id": 31,
-      "question": "[EXEMPLO] Pergunta 6 do Teste 2 - substituir pela pergunta real",
+      "id": 30,
+      "question": "Para conduzir com segurança, deve moderar especialmente a velocidade...",
+      "image": "/images/questions/q030.jpg",
       "options": [
-        "Alternativa A (exemplo)",
-        "Alternativa B (exemplo)",
-        "Alternativa C (exemplo)"
+        "só nas pontes, túneis e passagens de nível.",
+        "nos cruzamentos e entroncamentos nos que tenha prioridade de passagem.",
+        "nas curvas, lombas e outros locais de visibilidade reduzida.",
+        "nos locais assinalados com sinais de obrigação."
       ],
       "correctAnswer": 3
     },
     {
-      "id": 32,
-      "question": "[EXEMPLO] Pergunta 7 do Teste 2 - substituir pela pergunta real",
+      "id": 31,
+      "question": "Na condução nocturna, os hábitos do condutor aumentam ou não a fadiga?",
+      "image": "/images/questions/q031.jpg",
       "options": [
-        "Alternativa A (exemplo)",
-        "Alternativa B (exemplo)",
-        "Alternativa C (exemplo)"
+        "Factores como alimentação, seu tipo, quantidade e frequência não acentuam a fadiga.",
+        "Sim, factores como alimentação, seu tipo, quantidade e frequência.",
+        "Apenas a ingestão de bebidas alcoólicas acentuam a fadiga.",
+        "Os hábitos do condutor não aumentam a fadiga."
       ],
-      "correctAnswer": 1
+      "correctAnswer": 2
     },
     {
-      "id": 33,
-      "question": "[EXEMPLO] Pergunta 8 do Teste 2 - substituir pela pergunta real",
+      "id": 32,
+      "question": "A definição de berma é:",
+      "image": "/images/questions/q032.jpg",
       "options": [
-        "Alternativa A (exemplo)",
-        "Alternativa B (exemplo)",
-        "Alternativa C (exemplo)"
+        "Superfície de via pública especialmente destinada ao trânsito de veículos e que ladeia a faixa de rodagem;",
+        "Superfície de via pública não especialmente destinada ao trânsito de veículos e que ladeia a faixa de rodagem;",
+        "Superfície de via pública destinada ao trânsito de veículos e que ladeia a faixa de rodagem;",
+        "Superfície de via pública não especialmente destinada ao trânsito de automóveis e que ladeia a faixa de rodagem;"
       ],
       "correctAnswer": 2
     },
     {
       "id": 34,
-      "question": "[EXEMPLO] Pergunta 9 do Teste 2 - substituir pela pergunta real",
+      "question": "Quando os pneus têm uma pressão incorrecta:",
+      "image": "/images/questions/q034.jpg",
       "options": [
-        "Alternativa A (exemplo)",
-        "Alternativa B (exemplo)",
-        "Alternativa C (exemplo)"
-      ],
-      "correctAnswer": 3
-    },
-    {
-      "id": 35,
-      "question": "[EXEMPLO] Pergunta 10 do Teste 2 - substituir pela pergunta real",
-      "options": [
-        "Alternativa A (exemplo)",
-        "Alternativa B (exemplo)",
-        "Alternativa C (exemplo)"
+        "Desgastam-se mais e correm maior risco de rebentar.",
+        "Desgastam-se menos e têm menos risco de rebentar.",
+        "Consome-se menos combustível.",
+        "Melhora a estabilidade do veículo e o seu conforto."
       ],
       "correctAnswer": 1
     },
     {
-      "id": 36,
-      "question": "[EXEMPLO] Pergunta 11 do Teste 2 - substituir pela pergunta real",
+      "id": 35,
+      "question": "O uso do capacete para proteger a cabeça...",
+      "image": "/images/questions/q035.jpg",
       "options": [
-        "Alternativa A (exemplo)",
-        "Alternativa B (exemplo)",
-        "Alternativa C (exemplo)"
+        "é recomendável para os condutores e passageiros de motociclos, mas não é obrigatório.",
+        "é obrigatório para os condutores e passageiros de motociclos e ciclomotores.",
+        "só é obrigatório para os condutores e passageiros de motociclos.",
+        "não é eficaz em caso de acidente."
       ],
       "correctAnswer": 2
     },
     {
-      "id": 37,
-      "question": "[EXEMPLO] Pergunta 12 do Teste 2 - substituir pela pergunta real",
+      "id": 36,
+      "question": "O significado deste sinal é:",
+      "image": "/images/questions/q036.jpg",
       "options": [
-        "Alternativa A (exemplo)",
-        "Alternativa B (exemplo)",
-        "Alternativa C (exemplo)"
+        "Zona onde só podem passar três carros de cada vez.",
+        "Zona de estacionamento em fila.",
+        "Congestionamento de tráfego.",
+        "Zona de paragem em fila."
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 37,
+      "question": "Que indica a marca rodoviária?",
+      "image": "/images/questions/q037.jpg",
+      "options": [
+        "Linha de paragem obrigatória com stop.",
+        "Linha de paragem obrigatória.",
+        "Linha de cedência de prioridade com símbolo triangular."
       ],
       "correctAnswer": 3
     },
     {
       "id": 38,
-      "question": "[EXEMPLO] Pergunta 13 do Teste 2 - substituir pela pergunta real",
+      "question": "O que indica o sinal circular?",
+      "image": "/images/questions/q038.jpg",
       "options": [
-        "Alternativa A (exemplo)",
-        "Alternativa B (exemplo)",
-        "Alternativa C (exemplo)"
-      ],
-      "correctAnswer": 1
-    },
-    {
-      "id": 39,
-      "question": "[EXEMPLO] Pergunta 14 do Teste 2 - substituir pela pergunta real",
-      "options": [
-        "Alternativa A (exemplo)",
-        "Alternativa B (exemplo)",
-        "Alternativa C (exemplo)"
+        "Trânsito proibido para todos os veículos automóveis.",
+        "Proibição de ultrapassagem para motociclos simples.",
+        "Proibição de ultrapassagem para automóveis ligeiros."
       ],
       "correctAnswer": 2
     },
     {
-      "id": 40,
-      "question": "[EXEMPLO] Pergunta 15 do Teste 2 - substituir pela pergunta real",
+      "id": 39,
+      "question": "Qual é a validade que tem a carta de condução da categoria B?",
+      "image": "/images/questions/q039.jpg",
       "options": [
-        "Alternativa A (exemplo)",
-        "Alternativa B (exemplo)",
-        "Alternativa C (exemplo)"
+        "Cinco anos.",
+        "Dois anos.",
+        "Três anos.",
+        "Dez anos."
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 40,
+      "question": "A recolha da informação é influenciada pela fadiga?",
+      "image": "/images/questions/q040.jpg",
+      "options": [
+        "Não.",
+        "Sim, mas apenas em condução urbana.",
+        "Sim, assim como influencía toda a tarefa da condução.",
+        "Não, a menos que o condutor esteja muito cansado."
       ],
       "correctAnswer": 3
     },
     {
       "id": 41,
-      "question": "[EXEMPLO] Pergunta 16 do Teste 2 - substituir pela pergunta real",
+      "question": "Que deve fazer perante um ferido que tenha uma forte hemorragia na perna?",
+      "image": "/images/questions/q041.jpg",
       "options": [
-        "Alternativa A (exemplo)",
-        "Alternativa B (exemplo)",
-        "Alternativa C (exemplo)"
-      ],
-      "correctAnswer": 1
-    },
-    {
-      "id": 42,
-      "question": "[EXEMPLO] Pergunta 17 do Teste 2 - substituir pela pergunta real",
-      "options": [
-        "Alternativa A (exemplo)",
-        "Alternativa B (exemplo)",
-        "Alternativa C (exemplo)"
+        "Por pomada na ferida.",
+        "Cobrir a ferida e levantar-lhe a perna para reduzir a hemorragia.",
+        "Deve sempre fazer um torniquete na perna lesionada."
       ],
       "correctAnswer": 2
     },
     {
-      "id": 43,
-      "question": "[EXEMPLO] Pergunta 18 do Teste 2 - substituir pela pergunta real",
+      "id": 42,
+      "question": "Factores de risco serão:",
+      "image": "/images/questions/q042.jpg",
       "options": [
-        "Alternativa A (exemplo)",
-        "Alternativa B (exemplo)",
-        "Alternativa C (exemplo)"
+        "Todos os elementos exteriores a um veículo que possam provocar riscos na pintura.",
+        "Todas as marcas rodoviárias que contenham riscos.",
+        "Todos os factores que aumentem o risco de acidente.",
+        "Todos os factores externos ao condutor."
       ],
       "correctAnswer": 3
     },
     {
-      "id": 44,
-      "question": "[EXEMPLO] Pergunta 19 do Teste 2 - substituir pela pergunta real",
+      "id": 43,
+      "question": "Sempre que no mesmo sentido sejam possíveis duas ou mais filas de trânsito:",
+      "image": "/images/questions/q043.jpg",
       "options": [
-        "Alternativa A (exemplo)",
-        "Alternativa B (exemplo)",
-        "Alternativa C (exemplo)"
+        "O condutor deve circular pela via de trânsito mais à direita, podendo utilizar-se outra se não houver lugar naquela, e para ultrapassar ou mudar de direcção.",
+        "O condutor deve circular pela via de trânsito mais à esquerda, podendo utilizar-se outra se não houver lugar naquela, e para ultrapassar ou mudar de direcção.",
+        "O condutor deve circular pela via de trânsito mais à esquerda, podendo utilizar-se outra se não houver lugar naquela, e para estacionar.",
+        "O condutor deve circular pela via de trânsito mais à direita, podendo utilizar-se outra, para ultrapassar ou mudar de direcção."
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 44,
+      "question": "O que indica o sinal?",
+      "image": "/images/questions/q044.jpg",
+      "options": [
+        "Área reservada para autocarros e autocarros médios.",
+        "Parque de estacionamento para autocarros e autocarros médios.",
+        "Faixa reservada para qualquer tipo de autocarro do lado esquerdo."
       ],
       "correctAnswer": 1
     },
     {
       "id": 45,
-      "question": "[EXEMPLO] Pergunta 20 do Teste 2 - substituir pela pergunta real",
+      "question": "Pode uma criança com idade inferior a 3 anos viajar no banco da frente do automóvel?",
+      "image": "/images/questions/q045.jpg",
       "options": [
-        "Alternativa A (exemplo)",
-        "Alternativa B (exemplo)",
-        "Alternativa C (exemplo)"
-      ],
-      "correctAnswer": 2
-    },
-    {
-      "id": 46,
-      "question": "[EXEMPLO] Pergunta 21 do Teste 2 - substituir pela pergunta real",
-      "options": [
-        "Alternativa A (exemplo)",
-        "Alternativa B (exemplo)",
-        "Alternativa C (exemplo)"
+        "Sim, sempre que utilize o cinto de segurança.",
+        "Não, em nenhum caso.",
+        "Sim, utilizando um sistema de retenção virado para a retaguarda e com a almofada de ar frontal (airbag) do lado do passageiro desactivado.",
+        "Sim, quando o automóvel não tenha nenhum cinto de segurança."
       ],
       "correctAnswer": 3
     },
     {
-      "id": 47,
-      "question": "[EXEMPLO] Pergunta 22 do Teste 2 - substituir pela pergunta real",
+      "id": 46,
+      "question": "Pode conduzir um automóvel ligeiro com reboque com a carta de condução da categoria B?",
+      "image": "/images/questions/q046.jpg",
       "options": [
-        "Alternativa A (exemplo)",
-        "Alternativa B (exemplo)",
-        "Alternativa C (exemplo)"
+        "Sim, desde que o peso bruto do reboque não exceda 750 kg.",
+        "Não, é necessária a da categoria C1E.",
+        "Sim, desde que o peso bruto do reboque não exceda 3500 kg.",
+        "Não, é necessária a da categoria G."
       ],
       "correctAnswer": 1
     },
     {
-      "id": 48,
-      "question": "[EXEMPLO] Pergunta 23 do Teste 2 - substituir pela pergunta real",
+      "id": 47,
+      "question": "O facto de conduzir de noite, deve ter influência na velocidade a que segue?",
+      "image": "/images/questions/q047.jpg",
       "options": [
-        "Alternativa A (exemplo)",
-        "Alternativa B (exemplo)",
-        "Alternativa C (exemplo)"
+        "Não, porque a utilização de luzes é obrigatória.",
+        "Sim, mas apenas dentro das localidades.",
+        "Sim.",
+        "Não, se conheço bem a estrada."
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 48,
+      "question": "Exploração perceptiva é:",
+      "image": "/images/questions/q048.jpg",
+      "options": [
+        "Procedimentos do condutor para manter a trajectória do veículo controlada.",
+        "Procedimentos do condutor, para recolher do ambiente rodoviário, as informações importantes para a tarefa de condução.",
+        "Procedimentos do condutor para realizar manobras mais rapidamente."
       ],
       "correctAnswer": 2
     },
     {
       "id": 49,
-      "question": "[EXEMPLO] Pergunta 24 do Teste 2 - substituir pela pergunta real",
+      "question": "Como deve ser feita a carga e descarga de um veículo na via pública?",
+      "image": "/images/questions/q049.jpg",
       "options": [
-        "Alternativa A (exemplo)",
-        "Alternativa B (exemplo)",
-        "Alternativa C (exemplo)"
+        "Sempre pela retaguarda.",
+        "Sempre pela direita.",
+        "Pela retaguarda ou pelo lado da faixa de rodagem junto da qual o veículo esteja parado ou estacionado."
       ],
       "correctAnswer": 3
     },
     {
       "id": 50,
-      "question": "[EXEMPLO] Pergunta 25 do Teste 2 - substituir pela pergunta real",
+      "question": "Se estacionar o veículo na faixa de rodagem desde anoitecer até ao amanhecer, deve utilizar alguma luz?",
+      "image": "/images/questions/q050.jpg",
       "options": [
-        "Alternativa A (exemplo)",
-        "Alternativa B (exemplo)",
-        "Alternativa C (exemplo)"
+        "Não, mesmo que seja num local sem iluminação.",
+        "Sim, as de presença (mínimos), se a iluminação não permite reconhecer o veículo a 100 metros.",
+        "Sim, as de estrada (máximos).",
+        "Sim, as de cruzamento (médios), se a iluminação não permite reconhecer o veículo a 100 metros."
       ],
-      "correctAnswer": 1
+      "correctAnswer": 2
     }
   ]
 }
