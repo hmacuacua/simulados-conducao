@@ -2,253 +2,269 @@
   "questions": [
     {
       "id": 51,
-      "question": "[EXEMPLO] Pergunta 1 do Teste 3 - substituir pela pergunta real",
+      "question": "Posso circular pela parte direita da faixa de rodagem numa via urbana com duplo sentido e uma faixa para cada sentido?",
+      "image": "/images/questions/q051.jpg",
       "options": [
-        "Alternativa A (exemplo)",
-        "Alternativa B (exemplo)",
-        "Alternativa C (exemplo)"
-      ],
-      "correctAnswer": 2
-    },
-    {
-      "id": 52,
-      "question": "[EXEMPLO] Pergunta 2 do Teste 3 - substituir pela pergunta real",
-      "options": [
-        "Alternativa A (exemplo)",
-        "Alternativa B (exemplo)",
-        "Alternativa C (exemplo)"
+        "Sim, na aproximação a um cruzamento em que pretenda mudar de direcção à direita.",
+        "Sim, em via urbana posso circular pela via da esquerda ou a da direita.",
+        "Sim, para ultrapassar.",
+        "Não."
       ],
       "correctAnswer": 3
     },
     {
-      "id": 53,
-      "question": "[EXEMPLO] Pergunta 3 do Teste 3 - substituir pela pergunta real",
-      "options": [
-        "Alternativa A (exemplo)",
-        "Alternativa B (exemplo)",
-        "Alternativa C (exemplo)"
-      ],
-      "correctAnswer": 1
-    },
-    {
       "id": 54,
-      "question": "[EXEMPLO] Pergunta 4 do Teste 3 - substituir pela pergunta real",
+      "question": "O que indica o sinal?",
+      "image": "/images/questions/q054.jpg",
       "options": [
-        "Alternativa A (exemplo)",
-        "Alternativa B (exemplo)",
-        "Alternativa C (exemplo)"
+        "Fim da fila de trânsito à esquerda.",
+        "Convergência de filas de trânsito.",
+        "Fim da fila de trânsito à direita."
       ],
       "correctAnswer": 2
     },
     {
       "id": 55,
-      "question": "[EXEMPLO] Pergunta 5 do Teste 3 - substituir pela pergunta real",
+      "question": "Em situações de chuva forte:",
+      "image": "/images/questions/q055.jpg",
       "options": [
-        "Alternativa A (exemplo)",
-        "Alternativa B (exemplo)",
-        "Alternativa C (exemplo)"
-      ],
-      "correctAnswer": 3
-    },
-    {
-      "id": 56,
-      "question": "[EXEMPLO] Pergunta 6 do Teste 3 - substituir pela pergunta real",
-      "options": [
-        "Alternativa A (exemplo)",
-        "Alternativa B (exemplo)",
-        "Alternativa C (exemplo)"
+        "Aumenta a probabilidade de aquaplanagem (hidroplanagem).",
+        "Reduz a probabilidade de aquaplanagem (hidroplanagem).",
+        "Reduz a probabilidade de aquaplanagem (hidroplanagem), sobretudo a velocidade moderada."
       ],
       "correctAnswer": 1
     },
     {
-      "id": 57,
-      "question": "[EXEMPLO] Pergunta 7 do Teste 3 - substituir pela pergunta real",
+      "id": 56,
+      "question": "O significado destes sinais é:",
+      "image": "/images/questions/q056.jpg",
       "options": [
-        "Alternativa A (exemplo)",
-        "Alternativa B (exemplo)",
-        "Alternativa C (exemplo)"
+        "A - Parque de descanso; B - Parque de estacionamento para veículos do corpo diplomático.",
+        "A - Parque de estacionamento; B - Parque de estacionamento para veículos do corpo diplomático.",
+        "A - Parque de estacionamento; B - Parque de estacionamento para veículos do governo.",
+        "A - Parque de estacionamento; B - Parque de estacionamento para veículos do ministério."
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 57,
+      "question": "Como medida de prevenção, quando o piso da via está molhado, deve:",
+      "image": "/images/questions/q057.jpg",
+      "options": [
+        "Parar.",
+        "Reduzir a velocidade.",
+        "Aumentar um pouco a velocidade para que a distância de paragem diminua.",
+        "Reduzir a distância de segurança."
       ],
       "correctAnswer": 2
     },
     {
       "id": 58,
-      "question": "[EXEMPLO] Pergunta 8 do Teste 3 - substituir pela pergunta real",
+      "question": "O que indica o sinal circular com fundo azul?",
+      "image": "/images/questions/q058.jpg",
       "options": [
-        "Alternativa A (exemplo)",
-        "Alternativa B (exemplo)",
-        "Alternativa C (exemplo)"
+        "Via obrigatória para veículos de construção.",
+        "Via obrigatória para autocarros de excursão.",
+        "Via obrigatória para circulação de veículos de dimensões anormais."
       ],
       "correctAnswer": 3
     },
     {
       "id": 59,
-      "question": "[EXEMPLO] Pergunta 9 do Teste 3 - substituir pela pergunta real",
+      "question": "O que se entende por sanção?",
+      "image": "/images/questions/q059.jpg",
       "options": [
-        "Alternativa A (exemplo)",
-        "Alternativa B (exemplo)",
-        "Alternativa C (exemplo)"
+        "A repetição de valores positivos.",
+        "A repetição de valores negativos.",
+        "O prémio ou castigo anexo às acções humanas."
       ],
-      "correctAnswer": 1
+      "correctAnswer": 3
     },
     {
       "id": 60,
-      "question": "[EXEMPLO] Pergunta 10 do Teste 3 - substituir pela pergunta real",
+      "question": "Os condutores não podem exceder as seguintes velocidades instantâneas (em quilómetros/hora):",
+      "image": "/images/questions/q060.jpg",
       "options": [
-        "Alternativa A (exemplo)",
-        "Alternativa B (exemplo)",
-        "Alternativa C (exemplo)"
-      ],
-      "correctAnswer": 2
-    },
-    {
-      "id": 61,
-      "question": "[EXEMPLO] Pergunta 11 do Teste 3 - substituir pela pergunta real",
-      "options": [
-        "Alternativa A (exemplo)",
-        "Alternativa B (exemplo)",
-        "Alternativa C (exemplo)"
-      ],
-      "correctAnswer": 3
-    },
-    {
-      "id": 62,
-      "question": "[EXEMPLO] Pergunta 12 do Teste 3 - substituir pela pergunta real",
-      "options": [
-        "Alternativa A (exemplo)",
-        "Alternativa B (exemplo)",
-        "Alternativa C (exemplo)"
+        "Automóveis pesados de passageiros dentro das localidades 60, fora das localidades 100.",
+        "Automóveis pesados de passageiros dentro das localidades 50, fora das localidades 100.",
+        "Automóveis pesados de passageiros dentro das localidades 60, fora das localidades 120.",
+        "Automóveis pesados de passageiros dentro das localidades 50, fora das localidades 120."
       ],
       "correctAnswer": 1
     },
     {
-      "id": 63,
-      "question": "[EXEMPLO] Pergunta 13 do Teste 3 - substituir pela pergunta real",
+      "id": 61,
+      "question": "O significado deste sinal é:",
+      "image": "/images/questions/q061.jpg",
       "options": [
-        "Alternativa A (exemplo)",
-        "Alternativa B (exemplo)",
-        "Alternativa C (exemplo)"
+        "Queda de pedras à direita.",
+        "Queda de pedras à esquerda.",
+        "Estrada com buracos na esquerda.",
+        "Estrada com buracos na direita."
       ],
       "correctAnswer": 2
     },
     {
-      "id": 64,
-      "question": "[EXEMPLO] Pergunta 14 do Teste 3 - substituir pela pergunta real",
+      "id": 62,
+      "question": "O significado deste sinal é:",
+      "image": "/images/questions/q062.jpg",
       "options": [
-        "Alternativa A (exemplo)",
-        "Alternativa B (exemplo)",
-        "Alternativa C (exemplo)"
+        "Prioridade para quem circula à esquerda.",
+        "Prioridade para quem circula à direita.",
+        "Trânsito nos dois sentidos.",
+        "Prioridade temporária para quem circula à direita."
       ],
       "correctAnswer": 3
     },
     {
-      "id": 65,
-      "question": "[EXEMPLO] Pergunta 15 do Teste 3 - substituir pela pergunta real",
+      "id": 63,
+      "question": "Um pára-brisas sujo, à noite e com chuva, pode:",
+      "image": "/images/questions/q063.jpg",
       "options": [
-        "Alternativa A (exemplo)",
-        "Alternativa B (exemplo)",
-        "Alternativa C (exemplo)"
+        "Aumentar a capacidade de ver as alternativas de acção e aumentar o tempo de análise necessário à tomada de decisão.",
+        "Diminuir o tempo de reacção.",
+        "Diminuir a capacidade de ver as alternativas de acção e aumentar o tempo de análise necessário à tomada de decisão."
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 64,
+      "question": "Os condutores não podem exceder as seguintes velocidades instantâneas (em quilómetros/hora):",
+      "image": "/images/questions/q064.jpg",
+      "options": [
+        "Motociclos com carro, dentro das localidades 40, fora das localidades 70.",
+        "Motociclos com carro, dentro das localidades 50, fora das localidades 70.",
+        "Motociclos com carro, dentro das localidades 50, fora das localidades 80.",
+        "Motociclos com carro, dentro das localidades 60, fora das localidades 90."
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 65,
+      "question": "O significado deste sinal é:",
+      "image": "/images/questions/q065.jpg",
+      "options": [
+        "Trabalhos na estrada.",
+        "Obras adjudicadas.",
+        "Obras incompletas.",
+        "Prudência porque o parque está em obras."
       ],
       "correctAnswer": 1
     },
     {
       "id": 66,
-      "question": "[EXEMPLO] Pergunta 16 do Teste 3 - substituir pela pergunta real",
+      "question": "As luzes devem ser usadas, durante o nevoeiro (cacimba) :",
+      "image": "/images/questions/q066.jpg",
       "options": [
-        "Alternativa A (exemplo)",
-        "Alternativa B (exemplo)",
-        "Alternativa C (exemplo)"
+        "De dia ou de noite.",
+        "Só durante a noite.",
+        "Durante o dia, se o nevoeiro for muito denso.",
+        "De dia e de noite, principalmente as luzes de estrada."
       ],
-      "correctAnswer": 2
+      "correctAnswer": 1
     },
     {
       "id": 67,
-      "question": "[EXEMPLO] Pergunta 17 do Teste 3 - substituir pela pergunta real",
+      "question": "O que deve fazer quando um velocípede segue no mesmo sentido de trânsito?",
+      "image": "/images/questions/q067.jpg",
       "options": [
-        "Alternativa A (exemplo)",
-        "Alternativa B (exemplo)",
-        "Alternativa C (exemplo)"
+        "Utilizar os sinais sonoros.",
+        "Ultrapassá-lo a grande velocidade.",
+        "Ter em atenção a instabilidade desse veículo."
       ],
       "correctAnswer": 3
     },
     {
       "id": 68,
-      "question": "[EXEMPLO] Pergunta 18 do Teste 3 - substituir pela pergunta real",
+      "question": "O que indica o sinal?",
+      "image": "/images/questions/q068.jpg",
       "options": [
-        "Alternativa A (exemplo)",
-        "Alternativa B (exemplo)",
-        "Alternativa C (exemplo)"
-      ],
-      "correctAnswer": 1
-    },
-    {
-      "id": 69,
-      "question": "[EXEMPLO] Pergunta 19 do Teste 3 - substituir pela pergunta real",
-      "options": [
-        "Alternativa A (exemplo)",
-        "Alternativa B (exemplo)",
-        "Alternativa C (exemplo)"
+        "Trânsito proibido a veículos de peso total superior a 2 toneladas.",
+        "Trânsito proibido a veículos de peso por eixo superior a 2 toneladas.",
+        "Trânsito proibido a veículos de peso por eixo inferior a 2 toneladas."
       ],
       "correctAnswer": 2
     },
     {
-      "id": 70,
-      "question": "[EXEMPLO] Pergunta 20 do Teste 3 - substituir pela pergunta real",
+      "id": 69,
+      "question": "O agente regulador de trânsito, manda:",
+      "image": "/images/questions/q069.jpg",
       "options": [
-        "Alternativa A (exemplo)",
-        "Alternativa B (exemplo)",
-        "Alternativa C (exemplo)"
+        "Parar o tráfego que venha da retaguarda e da frente.",
+        "Avançar o tráfego da esquerda.",
+        "Parar o tráfego que venha da retaguarda."
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 70,
+      "question": "O condutor está sujeito ao aparecimento de fadiga, quando circula com trânsito intenso?",
+      "image": "/images/questions/q070.jpg",
+      "options": [
+        "Não está porque circula a velocidade reduzida.",
+        "Não está porque nesta situação pode descansar devido à pouca velocidade do trânsito.",
+        "Está porque é uma situação de transito monótona o que provoca fadiga.",
+        "Está e para evitar a fadiga deve beber café e bebidas estimulantes."
       ],
       "correctAnswer": 3
     },
     {
       "id": 71,
-      "question": "[EXEMPLO] Pergunta 21 do Teste 3 - substituir pela pergunta real",
+      "question": "Dentro das localidades os sinais sonoros, só podem ser usados:",
+      "image": "/images/questions/q071.jpg",
       "options": [
-        "Alternativa A (exemplo)",
-        "Alternativa B (exemplo)",
-        "Alternativa C (exemplo)"
+        "Em caso de manifesta necessidade, podendo ser proibidos nas zonas em que o ordenamento do trânsito seja assegurado por agentes da autoridade ou por instrumentos de sinalização vertical.",
+        "Em caso de manifesta necessidade, podendo ser autorizados nas zonas em que o ordenamento do trânsito seja assegurado por sinalização vertical.",
+        "Em caso de manifesta necessidade, podendo ser autorizados nas zonas em que o ordenamento do trânsito seja assegurado por sinalização horizontal.",
+        "Sempre durante a noite;"
       ],
       "correctAnswer": 1
     },
     {
       "id": 72,
-      "question": "[EXEMPLO] Pergunta 22 do Teste 3 - substituir pela pergunta real",
+      "question": "Depois de ter tomado bebidas alcoólicas:",
+      "image": "/images/questions/q072.jpg",
       "options": [
-        "Alternativa A (exemplo)",
-        "Alternativa B (exemplo)",
-        "Alternativa C (exemplo)"
+        "O álcool entra directamente no sistema urinário.",
+        "O álcool entra rapidamente no sistema circulatório.",
+        "O álcool demora duas horas a entrar no sistema circulatório."
       ],
       "correctAnswer": 2
     },
     {
       "id": 73,
-      "question": "[EXEMPLO] Pergunta 23 do Teste 3 - substituir pela pergunta real",
+      "question": "A definição de localidade é:",
+      "image": "/images/questions/q073.jpg",
       "options": [
-        "Alternativa A (exemplo)",
-        "Alternativa B (exemplo)",
-        "Alternativa C (exemplo)"
+        "Zona com edificações cujos limites não são sinalizados.",
+        "Zona com edificações cujos limites são devidamente sinalizados.",
+        "Zona urbana cujos limites não são sinalizados.",
+        "Zona regional cujos limites são sinalizados com sinalização luminosa."
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 74,
+      "question": "O que indica o sinal luminoso?",
+      "image": "/images/questions/q074.jpg",
+      "options": [
+        "Acesso ou passagem autorizado.",
+        "Acesso ou passagem condicionado.",
+        "Acesso ou passagem interdito."
       ],
       "correctAnswer": 3
     },
     {
-      "id": 74,
-      "question": "[EXEMPLO] Pergunta 24 do Teste 3 - substituir pela pergunta real",
-      "options": [
-        "Alternativa A (exemplo)",
-        "Alternativa B (exemplo)",
-        "Alternativa C (exemplo)"
-      ],
-      "correctAnswer": 1
-    },
-    {
       "id": 75,
-      "question": "[EXEMPLO] Pergunta 25 do Teste 3 - substituir pela pergunta real",
+      "question": "Durante as ultrapassagens, a força do ar provocada pelos veículos pesados:",
+      "image": "/images/questions/q075.jpg",
       "options": [
-        "Alternativa A (exemplo)",
-        "Alternativa B (exemplo)",
-        "Alternativa C (exemplo)"
+        "Afecta em especial os veículos pesados.",
+        "Afecta igualmente ambos os veículos, sobretudo no início da manobra.",
+        "Afecta em especial os veículos ligeiros e veículos de 2 rodas.",
+        "Não tem influência para os outros condutores."
       ],
-      "correctAnswer": 2
+      "correctAnswer": 3
     }
   ]
 }
