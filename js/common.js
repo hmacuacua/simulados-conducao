@@ -1,4 +1,6 @@
-// Pequena função para criar elementos HTML de forma segura (sem innerHTML).
+// Funções partilhadas por todas as páginas.
+
+// Cria elementos HTML de forma segura (sem innerHTML).
 function h(tag, attrs, ...children) {
   const el = document.createElement(tag);
   for (const [k, v] of Object.entries(attrs || {})) {
@@ -12,3 +14,43 @@ function h(tag, attrs, ...children) {
   }
   return el;
 }
+
+// Ícone HTML a partir de texto SVG fixo (nunca de dados do utilizador).
+function icon(svg) {
+  const s = document.createElement('span');
+  s.className = 'icone';
+  s.innerHTML = svg;
+  return s;
+}
+
+const SINAL_SVG = '<svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="29" fill="#0a4d9c" stroke="#fff" stroke-width="4"/><path d="M32 14 L46 32 H37 V50 H27 V32 H18 Z" fill="#fff"/></svg>';
+
+// Topo e rodapé iguais em todas as páginas.
+(function montarEstrutura() {
+  const path = location.pathname;
+  const ativo = (href) => (href === '/' ? path === '/' || path.endsWith('index.html') : path.endsWith(href)) ? 'ativo' : '';
+
+  const topo = h('header', { class: 'topo' },
+    h('div', { class: 'wrap' },
+      h('a', { class: 'marca', href: '/' }, icon(SINAL_SVG), h('span', {}, SITE_NAME)),
+      h('nav', { class: 'menu', 'aria-label': 'Principal' },
+        h('a', { href: '/', class: ativo('/') }, 'Início'),
+        h('a', { href: '/testes.html', class: ativo('/testes.html') }, 'Testes'))));
+
+  const rodape = h('footer', { class: 'rodape' },
+    h('div', { class: 'faixa-estrada' }),
+    h('div', { class: 'wrap rodape-grid' },
+      h('div', {},
+        h('strong', { class: 'rodape-nome' }, SITE_NAME),
+        h('p', {}, 'Prepara-te para o exame de condução com perguntas baseadas no material de estudo da INATTER.')),
+      h('div', {},
+        h('strong', {}, 'Navegar'),
+        h('a', { href: '/' }, 'Início'),
+        h('a', { href: '/testes.html' }, 'Todos os testes'))),
+    h('div', { class: 'wrap copy' }, `© ${new Date().getFullYear()} ${SITE_NAME}. Plataforma independente de estudo, sem ligação oficial à INATTER.`));
+
+  document.body.prepend(topo);
+  document.body.append(rodape);
+  if (!document.body.dataset.titulo) document.title = SITE_NAME;
+  else document.title = `${document.body.dataset.titulo} · ${SITE_NAME}`;
+})();

@@ -1,4 +1,4 @@
-// Página "teste.html": fazer o teste e mostrar o resultado.
+// Página "teste.html": fazer o teste e ver o resultado.
 (async function () {
   const root = document.getElementById('app');
   const testId = Number(new URLSearchParams(location.search).get('id'));
@@ -30,8 +30,8 @@
 
     root.replaceChildren(
       h('div', { class: 'cabeca-teste' },
-        h('strong', {}, `Pergunta ${current + 1} de ${total}`),
-        h('span', {}, `${answered} respondidas`)),
+        h('span', { class: 'etiqueta' }, `Teste ${testId}`),
+        h('span', { class: 'resp' }, `${answered} de ${total} respondidas`)),
       h('div', { class: 'barra' }, h('i', { style: `width:${(answered / total) * 100}%` })),
       h('div', { class: 'numeros' }, questions.map((qq, i) =>
         h('button', {
@@ -40,7 +40,8 @@
           onclick: () => { current = i; renderQuestion(); },
         }, String(i + 1)))),
       h('div', { class: 'pergunta' },
-        q.image ? h('img', { src: q.image, alt: 'Imagem da pergunta', onerror: (e) => e.target.remove() }) : null,
+        h('p', { class: 'contador' }, `Pergunta ${current + 1} de ${total}`),
+        q.image ? h('div', { class: 'moldura' }, h('img', { src: q.image, alt: 'Imagem da pergunta', onerror: (e) => e.target.parentElement.remove() })) : null,
         h('h2', {}, q.question),
         h('div', { class: 'opcoes' }, q.options.map((text, i) =>
           h('button', {
@@ -73,25 +74,39 @@
     }
   }
 
+  function anel(percent, passed) {
+    const C = 2 * Math.PI * 54;
+    const dash = (Math.max(0, Math.min(100, percent)) / 100) * C;
+    const box = document.createElement('div');
+    box.className = 'anel ' + (passed ? 'ok' : 'mau');
+    box.innerHTML = `<svg viewBox="0 0 128 128" role="img" aria-label="${percent}%"><circle cx="64" cy="64" r="54" class="fundo"/><circle cx="64" cy="64" r="54" class="valor" stroke-dasharray="${dash} ${C}" transform="rotate(-90 64 64)"/><text x="64" y="73" text-anchor="middle">${percent}%</text></svg>`;
+    return box;
+  }
+
   function renderResult(r) {
     const reviewBox = h('div', {});
     root.replaceChildren(
-      h('h1', {}, `Resultado do Teste ${testId}`),
+      h('p', { class: 'etiqueta' }, `Teste ${testId}`),
+      h('h1', { class: 'titulo-resultado' }, 'Resultado do teste'),
+      h('div', { class: 'resultado-topo' },
+        anel(r.percent, r.passed),
+        h('div', {},
+          h('div', { class: 'veredito ' + (r.passed ? 'ok' : 'mau') }, r.passed ? 'Aprovado' : 'Reprovado'),
+          h('p', {}, `${r.correct} de ${r.total} respostas certas. São precisas 17 ou mais para passar.`))),
       h('div', { class: 'resumo' },
         h('div', {}, h('b', {}, String(r.correct)), h('span', {}, 'respostas certas')),
         h('div', {}, h('b', {}, String(r.wrong)), h('span', {}, 'respostas erradas')),
         h('div', {}, h('b', {}, `${r.percent}%`), h('span', {}, 'aproveitamento'))),
-      h('div', { class: 'veredito ' + (r.passed ? 'ok' : 'mau') }, r.passed ? 'APROVADO' : 'REPROVADO'),
-      h('p', {}, `${r.correct} de ${r.total} perguntas certas. São precisas 17 ou mais para passar.`),
-      h('div', { class: 'navegacao' },
-        h('button', { class: 'btn btn-sec', onclick: () => showReview(r, reviewBox) }, 'Rever respostas'),
-        h('a', { class: 'btn', href: 'testes.html' }, 'Outros testes')),
+      h('div', { class: 'acoes-resultado' },
+        h('button', { class: 'btn', onclick: () => showReview(r, reviewBox) }, 'Rever respostas'),
+        h('a', { class: 'btn btn-sec', href: `teste.html?id=${testId}` }, 'Repetir teste'),
+        h('a', { class: 'btn btn-sec', href: 'testes.html' }, 'Outros testes')),
       reviewBox);
     window.scrollTo(0, 0);
   }
 
   function showReview(r, box) {
-    box.replaceChildren(...r.review.map((q, i) =>
+    box.replaceChildren(h('h2', { class: 'titulo-revisao' }, 'Revisão das respostas'), ...r.review.map((q, i) =>
       h('div', { class: 'revisao-item ' + (q.isCorrect ? 'certa' : 'errada') },
         h('strong', {}, `${i + 1}. ${q.question}`),
         q.image ? h('img', { src: q.image, alt: '', onerror: (e) => e.target.remove() }) : null,
@@ -99,5 +114,6 @@
         q.isCorrect
           ? h('p', { class: 'tag-certa' }, 'Certa')
           : [h('p', { class: 'tag-errada' }, 'Errada'), h('p', {}, 'Resposta correta: ', q.options[q.correctIndex])])));
+    box.scrollIntoView({ behavior: 'smooth' });
   }
 })();

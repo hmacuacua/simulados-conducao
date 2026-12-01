@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" role="img" aria-label="Ilustração de uma estrada">
+<rect width="480" height="360" fill="#1d2329"/>
+<rect width="480" height="70" fill="#2b343c"/>
+<polygon points="228,70 252,70 425,360 55,360" fill="#3a434b"/>
+<polygon points="228,70 231,70 75,360 55,360" fill="#e9ecef"/>
+<polygon points="252,70 249,70 405,360 425,360" fill="#e9ecef"/>
+<polygon points="226.9,338 253.1,338 252.1,362 227.9,362" fill="#f2b705"/>
+<polygon points="228.8,290 251.2,290 249.9,318 230.1,318" fill="#f2b705"/>
+<polygon points="230.8,248 249.2,248 248.0,274 232.0,274" fill="#f2b705"/>
+<polygon points="232.5,214 247.5,214 246.5,236 233.5,236" fill="#f2b705"/>
+<polygon points="233.9,186 246.1,186 245.2,205 234.8,205" fill="#f2b705"/>
+<polygon points="235.1,163 244.9,163 244.2,179 235.8,179" fill="#f2b705"/>
+<polygon points="236.0,144 244.0,144 243.3,158 236.7,158" fill="#f2b705"/>
+<polygon points="236.8,128 243.2,128 242.6,140 237.4,140" fill="#f2b705"/>
+<rect x="0" y="70" width="55" height="1" fill="none"/>
+</svg>
