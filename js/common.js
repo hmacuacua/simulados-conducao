@@ -23,7 +23,7 @@ function icon(svg) {
   return s;
 }
 
-const SINAL_SVG = '<svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="29" fill="#0a4d9c" stroke="#fff" stroke-width="4"/><path d="M32 14 L46 32 H37 V50 H27 V32 H18 Z" fill="#fff"/></svg>';
+const SINAL_SVG = '<svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="29" fill="#0a4d9c" stroke="#fff" stroke-width="4"/><path d="M29.2 25.6A9 9 0 1 0 29.2 38.4" fill="none" stroke="#fff" stroke-width="5.2" stroke-linecap="round"/><path d="M50.2 25.6A9 9 0 1 0 50.2 38.4" fill="none" stroke="#f2b705" stroke-width="5.2" stroke-linecap="round"/></svg>';
 
 // Topo e rodapé iguais em todas as páginas.
 (function montarEstrutura() {
