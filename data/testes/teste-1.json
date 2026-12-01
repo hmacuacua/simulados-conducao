@@ -2,251 +2,285 @@
   "questions": [
     {
       "id": 1,
-      "question": "[EXEMPLO] Pergunta 1 do Teste 1 - substituir pela pergunta real",
+      "question": "O sinal indica:",
+      "image": "/images/questions/q001.jpg",
       "options": [
-        "Alternativa A (exemplo)",
-        "Alternativa B (exemplo)",
-        "Alternativa C (exemplo)"
+        "Existência de controlo de tráfego adiante.",
+        "Controlo policial por pirilampos.",
+        "Congestionamento do tráfego."
       ],
-      "correctAnswer": 3
+      "correctAnswer": 2
     },
     {
       "id": 2,
-      "question": "[EXEMPLO] Pergunta 2 do Teste 1 - substituir pela pergunta real",
+      "question": "Os automóveis classificam-se em:",
+      "image": "/images/questions/q002.jpg",
       "options": [
-        "Alternativa A (exemplo)",
-        "Alternativa B (exemplo)",
-        "Alternativa C (exemplo)"
+        "Ligeiros e Pesados.",
+        "Ligeiros, Pesados e Motociclos.",
+        "Motociclos, Ciclomotores, Triciclos, Quadriciclos, ligeiros e Pesados.",
+        "Ligeiros, Pesados e Mistos."
       ],
       "correctAnswer": 1
     },
     {
       "id": 3,
-      "question": "[EXEMPLO] Pergunta 3 do Teste 1 - substituir pela pergunta real",
+      "question": "É aconselhável viajar à noite para evitar a fadiga?",
+      "image": "/images/questions/q003.jpg",
       "options": [
-        "Alternativa A (exemplo)",
-        "Alternativa B (exemplo)",
-        "Alternativa C (exemplo)"
-      ],
-      "correctAnswer": 2
-    },
-    {
-      "id": 4,
-      "question": "[EXEMPLO] Pergunta 4 do Teste 1 - substituir pela pergunta real",
-      "options": [
-        "Alternativa A (exemplo)",
-        "Alternativa B (exemplo)",
-        "Alternativa C (exemplo)"
-      ],
-      "correctAnswer": 3
-    },
-    {
-      "id": 5,
-      "question": "[EXEMPLO] Pergunta 5 do Teste 1 - substituir pela pergunta real",
-      "options": [
-        "Alternativa A (exemplo)",
-        "Alternativa B (exemplo)",
-        "Alternativa C (exemplo)"
+        "Não, porque o sono aparece mais facilmente.",
+        "Sim, se a viagem é longa.",
+        "Sim, porque há menos tráfego.",
+        "Sim, viajar durante a noite é sempre mais seguro."
       ],
       "correctAnswer": 1
     },
     {
-      "id": 6,
-      "question": "[EXEMPLO] Pergunta 6 do Teste 1 - substituir pela pergunta real",
+      "id": 4,
+      "question": "O que indica o sinal de informação?",
+      "image": "/images/questions/q004.jpg",
       "options": [
-        "Alternativa A (exemplo)",
-        "Alternativa B (exemplo)",
-        "Alternativa C (exemplo)"
+        "Área reservada para automóveis ligeiros.",
+        "Área reservada para táxis.",
+        "Parque de estacionamento para automóveis ligeiros de passageiros."
       ],
-      "correctAnswer": 2
+      "correctAnswer": 1
+    },
+    {
+      "id": 5,
+      "question": "Que veículo deve retroceder para dar passagem ao outro, numa passagem estreita sem sinalização onde não seja possível efectuar o cruzamento?",
+      "image": "/images/questions/q005.jpg",
+      "options": [
+        "O veículo mais pesado.",
+        "O veículo com maior largura.",
+        "O veículo que está mais próximo do local em que o cruzamento seja possível.",
+        "O veículo que desce se for numa via de inclinação acentuada."
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 6,
+      "question": "Deve utilizar-se as luzes de perigo...",
+      "image": "/images/questions/q006.jpg",
+      "options": [
+        "ao estacionar em segunda fila.",
+        "para avisar os outros utentes que o veículo vai fazer marcha atrás.",
+        "em caso de imobilização por acidente ou avaria, se origina perigo para os demais utentes da via.",
+        "apenas quando o veículo esteja a ser rebocado."
+      ],
+      "correctAnswer": 3
     },
     {
       "id": 7,
-      "question": "[EXEMPLO] Pergunta 7 do Teste 1 - substituir pela pergunta real",
+      "question": "O que indica a marca rodoviária branca?",
+      "image": "/images/questions/q007.jpg",
       "options": [
-        "Alternativa A (exemplo)",
-        "Alternativa B (exemplo)",
-        "Alternativa C (exemplo)"
+        "Indica a existência de bandas sonoras.",
+        "Indica a redução de filas de trânsito.",
+        "Indica a existência de lombas."
       ],
       "correctAnswer": 3
     },
     {
       "id": 8,
-      "question": "[EXEMPLO] Pergunta 8 do Teste 1 - substituir pela pergunta real",
+      "question": "Atirar do veículo ou abandonar na via objectos ou substâncias, constitui contravenção:",
+      "image": "/images/questions/q008.jpg",
       "options": [
-        "Alternativa A (exemplo)",
-        "Alternativa B (exemplo)",
-        "Alternativa C (exemplo)"
+        "Leve.",
+        "Grave.",
+        "Média."
       ],
-      "correctAnswer": 1
+      "correctAnswer": 3
     },
     {
       "id": 9,
-      "question": "[EXEMPLO] Pergunta 9 do Teste 1 - substituir pela pergunta real",
+      "question": "Entende-se por visibilidade reduzida ou insuficiente, quando o condutor não possa avistar a faixa de rodagem em toda a sua largura numa extensão de:",
+      "image": "/images/questions/q009.jpg",
       "options": [
-        "Alternativa A (exemplo)",
-        "Alternativa B (exemplo)",
-        "Alternativa C (exemplo)"
-      ],
-      "correctAnswer": 2
-    },
-    {
-      "id": 10,
-      "question": "[EXEMPLO] Pergunta 10 do Teste 1 - substituir pela pergunta real",
-      "options": [
-        "Alternativa A (exemplo)",
-        "Alternativa B (exemplo)",
-        "Alternativa C (exemplo)"
-      ],
-      "correctAnswer": 3
-    },
-    {
-      "id": 11,
-      "question": "[EXEMPLO] Pergunta 11 do Teste 1 - substituir pela pergunta real",
-      "options": [
-        "Alternativa A (exemplo)",
-        "Alternativa B (exemplo)",
-        "Alternativa C (exemplo)"
+        "Pelo menos, 50 metros.",
+        "Pelo menos, 200 metros.",
+        "Pelo menos, 100 metros.",
+        "Pelo menos, 25 metros."
       ],
       "correctAnswer": 1
     },
     {
-      "id": 12,
-      "question": "[EXEMPLO] Pergunta 12 do Teste 1 - substituir pela pergunta real",
+      "id": 10,
+      "question": "O que indica o sinal?",
+      "image": "/images/questions/q010.jpg",
       "options": [
-        "Alternativa A (exemplo)",
-        "Alternativa B (exemplo)",
-        "Alternativa C (exemplo)"
+        "Sentido proibido.",
+        "Trânsito proibido.",
+        "Trânsito proibido a automóveis ligeiros de passageiros."
       ],
       "correctAnswer": 2
     },
     {
-      "id": 13,
-      "question": "[EXEMPLO] Pergunta 13 do Teste 1 - substituir pela pergunta real",
+      "id": 11,
+      "question": "Uma das consequências de aumentar a velocidade, é que...",
+      "image": "/images/questions/q011.jpg",
       "options": [
-        "Alternativa A (exemplo)",
-        "Alternativa B (exemplo)",
-        "Alternativa C (exemplo)"
+        "melhora o tempo de reacção.",
+        "aumenta a gravidade das lesões em caso de acidente.",
+        "reduz a distância de travagem.",
+        "reduz as distracções."
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 12,
+      "question": "O trânsito de veículos ou de animais é feito...",
+      "image": "/images/questions/q012.jpg",
+      "options": [
+        "do lado direito das faixas de rodagem e o mais próximo possível das bermas ou passeios.",
+        "próximo do eixo da via.",
+        "pela esquerda das faixas de rodagem e o mais próximo possível das bermas ou passeios, mas a uma distância destes que permita evitar qualquer acidente."
       ],
       "correctAnswer": 3
     },
     {
-      "id": 14,
-      "question": "[EXEMPLO] Pergunta 14 do Teste 1 - substituir pela pergunta real",
+      "id": 13,
+      "question": "Numa auto - estrada, pode-se inverter o sentido de marcha?",
+      "image": "/images/questions/q013.jpg",
       "options": [
-        "Alternativa A (exemplo)",
-        "Alternativa B (exemplo)",
-        "Alternativa C (exemplo)"
+        "Sempre que possível.",
+        "Nunca.",
+        "Sim, se a manobra for feita lentamente."
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 14,
+      "question": "O que indica o sinal?",
+      "image": "/images/questions/q014.jpg",
+      "options": [
+        "Paragem proibida a veículos que transportam substâncias perigosas.",
+        "Paragem obrigatória para veículos que transportam substâncias perigosas.",
+        "Área reservada para veículos que transportam substâncias perigosas."
       ],
       "correctAnswer": 1
     },
     {
       "id": 15,
-      "question": "[EXEMPLO] Pergunta 15 do Teste 1 - substituir pela pergunta real",
+      "question": "Que comunica o condutor aos outros utentes da via?",
+      "image": "/images/questions/q015.jpg",
       "options": [
-        "Alternativa A (exemplo)",
-        "Alternativa B (exemplo)",
-        "Alternativa C (exemplo)"
-      ],
-      "correctAnswer": 2
-    },
-    {
-      "id": 16,
-      "question": "[EXEMPLO] Pergunta 16 do Teste 1 - substituir pela pergunta real",
-      "options": [
-        "Alternativa A (exemplo)",
-        "Alternativa B (exemplo)",
-        "Alternativa C (exemplo)"
+        "Que vai voltar para o lado esquerdo do volante.",
+        "Que vai voltar para o lado direito do volante.",
+        "Que vai reduzir a velocidade."
       ],
       "correctAnswer": 3
     },
     {
-      "id": 17,
-      "question": "[EXEMPLO] Pergunta 17 do Teste 1 - substituir pela pergunta real",
+      "id": 16,
+      "question": "O que indica o sinal?",
+      "image": "/images/questions/q016.jpg",
       "options": [
-        "Alternativa A (exemplo)",
-        "Alternativa B (exemplo)",
-        "Alternativa C (exemplo)"
+        "A presença de cancela motorizada ao centro.",
+        "A presença de ponte móvel.",
+        "A presença de entroncamento oblíquo à esquerda."
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 17,
+      "question": "O que indica o sinal?",
+      "image": "/images/questions/q017.jpg",
+      "options": [
+        "Pré-advertência da direcção de saída.",
+        "Advertência da direcção de saída.",
+        "Direcção de saída."
       ],
       "correctAnswer": 1
     },
     {
       "id": 18,
-      "question": "[EXEMPLO] Pergunta 18 do Teste 1 - substituir pela pergunta real",
+      "question": "Considera-se morte por acidente de viação:",
+      "image": "/images/questions/q018.jpg",
       "options": [
-        "Alternativa A (exemplo)",
-        "Alternativa B (exemplo)",
-        "Alternativa C (exemplo)"
-      ],
-      "correctAnswer": 2
-    },
-    {
-      "id": 19,
-      "question": "[EXEMPLO] Pergunta 19 do Teste 1 - substituir pela pergunta real",
-      "options": [
-        "Alternativa A (exemplo)",
-        "Alternativa B (exemplo)",
-        "Alternativa C (exemplo)"
-      ],
-      "correctAnswer": 3
-    },
-    {
-      "id": 20,
-      "question": "[EXEMPLO] Pergunta 20 do Teste 1 - substituir pela pergunta real",
-      "options": [
-        "Alternativa A (exemplo)",
-        "Alternativa B (exemplo)",
-        "Alternativa C (exemplo)"
+        "Aquela que ocorre até 30 dias após o registo do sinistro.",
+        "Só aquela que ocorre no local do sinistro.",
+        "Só aquela aquela que ocorre à caminho da unidade sanitária.",
+        "Aquela que ocorre 30 dias depois do registo do sinistro."
       ],
       "correctAnswer": 1
     },
     {
-      "id": 21,
-      "question": "[EXEMPLO] Pergunta 21 do Teste 1 - substituir pela pergunta real",
+      "id": 19,
+      "question": "Os peões, para atravessar a faixa de rodagem...",
+      "image": "/images/questions/q019.jpg",
       "options": [
-        "Alternativa A (exemplo)",
-        "Alternativa B (exemplo)",
-        "Alternativa C (exemplo)"
+        "podem fazê-lo sem utilizar as passagens para peões, se não existe nenhuma a uma distância inferior a 10 m.",
+        "estão sempre obrigados a utilizar a passagem desnivelada para peões.",
+        "têm sempre prioridade de passagem.",
+        "devem certificar-se de que a distância e velocidade dos veículos, permite fazê-lo sem perigo de acidente."
+      ],
+      "correctAnswer": 4
+    },
+    {
+      "id": 20,
+      "question": "Nos veículos de mercadorias, a carga deve ser disposta de modo a que:",
+      "image": "/images/questions/q020.jpg",
+      "options": [
+        "O principal peso fique sobre o eixo da retaguarda.",
+        "Fique livre o maior espaço possível à retaguarda da caixa de carga.",
+        "Seja assegurado o equilíbrio do veículo, parado ou em movimento."
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 21,
+      "question": "O que indica o sinal?",
+      "image": "/images/questions/q021.jpg",
+      "options": [
+        "Trânsito proibido a peões, animais e veículos automóveis.",
+        "Trânsito proibido a peões, animais e veículos não automóveis.",
+        "Trânsito proibido a animais e veículos não automóveis."
       ],
       "correctAnswer": 2
     },
     {
       "id": 22,
-      "question": "[EXEMPLO] Pergunta 22 do Teste 1 - substituir pela pergunta real",
+      "question": "É proibido ultrapassar:",
+      "image": "/images/questions/q022.jpg",
       "options": [
-        "Alternativa A (exemplo)",
-        "Alternativa B (exemplo)",
-        "Alternativa C (exemplo)"
+        "Em todas as curvas.",
+        "Depois dos cruzamentos.",
+        "Nas estradas que só tenham uma via de trânsito para cada sentido.",
+        "Imediatamente antes e nas passagens para peões."
+      ],
+      "correctAnswer": 4
+    },
+    {
+      "id": 23,
+      "question": "Os automóveis pesados de passageiros, fora das localidades, não devem exceder a velocidade instantânea de:",
+      "image": "/images/questions/q023.jpg",
+      "options": [
+        "80 km/h.",
+        "120 km/h.",
+        "100 km/h."
       ],
       "correctAnswer": 3
     },
     {
-      "id": 23,
-      "question": "[EXEMPLO] Pergunta 23 do Teste 1 - substituir pela pergunta real",
-      "options": [
-        "Alternativa A (exemplo)",
-        "Alternativa B (exemplo)",
-        "Alternativa C (exemplo)"
-      ],
-      "correctAnswer": 1
-    },
-    {
       "id": 24,
-      "question": "[EXEMPLO] Pergunta 24 do Teste 1 - substituir pela pergunta real",
+      "question": "Todos os condutores de veículos ou animais são obrigados a...",
+      "image": "/images/questions/q024.jpg",
       "options": [
-        "Alternativa A (exemplo)",
-        "Alternativa B (exemplo)",
-        "Alternativa C (exemplo)"
+        "abandonar os veículos nos locais de estacionamento sem motivo justificado.",
+        "reduzir ou suspender intencionalmente a circulação, formando filas de trânsito desnecessárias.",
+        "obedecer ao sinal de paragem feito pelas autoridades com competência para fiscalização do trânsito."
       ],
-      "correctAnswer": 2
+      "correctAnswer": 3
     },
     {
       "id": 25,
-      "question": "[EXEMPLO] Pergunta 25 do Teste 1 - substituir pela pergunta real",
+      "question": "O que indica o sinal?",
+      "image": "/images/questions/q025.jpg",
       "options": [
-        "Alternativa A (exemplo)",
-        "Alternativa B (exemplo)",
-        "Alternativa C (exemplo)"
+        "Sentido obrigatório para a frente.",
+        "Via rápida.",
+        "Existência de portagem na via em que segue."
       ],
       "correctAnswer": 3
     }
