@@ -2,253 +2,291 @@
   "questions": [
     {
       "id": 76,
-      "question": "[EXEMPLO] Pergunta 1 do Teste 4 - substituir pela pergunta real",
+      "question": "O que indica o sinal?",
+      "image": "/images/questions/q076.jpg",
       "options": [
-        "Alternativa A (exemplo)",
-        "Alternativa B (exemplo)",
-        "Alternativa C (exemplo)"
-      ],
-      "correctAnswer": 3
-    },
-    {
-      "id": 77,
-      "question": "[EXEMPLO] Pergunta 2 do Teste 4 - substituir pela pergunta real",
-      "options": [
-        "Alternativa A (exemplo)",
-        "Alternativa B (exemplo)",
-        "Alternativa C (exemplo)"
-      ],
-      "correctAnswer": 1
-    },
-    {
-      "id": 78,
-      "question": "[EXEMPLO] Pergunta 3 do Teste 4 - substituir pela pergunta real",
-      "options": [
-        "Alternativa A (exemplo)",
-        "Alternativa B (exemplo)",
-        "Alternativa C (exemplo)"
+        "Desvio da fila de trânsito para a direita.",
+        "Desvio da fila de trânsito para a esquerda.",
+        "Desvio e aumento de filas de trânsito para a esquerda."
       ],
       "correctAnswer": 2
     },
     {
-      "id": 79,
-      "question": "[EXEMPLO] Pergunta 4 do Teste 4 - substituir pela pergunta real",
+      "id": 77,
+      "question": "É necessário verificar com frequência o sistema de iluminação?",
+      "image": "/images/questions/q077.jpg",
       "options": [
-        "Alternativa A (exemplo)",
-        "Alternativa B (exemplo)",
-        "Alternativa C (exemplo)"
+        "Sim, mudando todos os fusíveis.",
+        "Sim, para se assegurar que todas as luzes funcionam e que os faróis estão bem regulados.",
+        "Não, porque se deve fazer unicamente numa oficina.",
+        "Não, é suficiente a revisão na inspecção periódica obrigatória."
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 78,
+      "question": "Que deve fazer o condutor de um veículo avariado enquanto não for devidamente estacionado ou removido?",
+      "image": "/images/questions/q078.jpg",
+      "options": [
+        "Colocar os sinais de pré-sinalização de perigo e depois vestir o colete reflector.",
+        "Colocar um sinal de pré-sinalização de perigo 5 metros à frente do veículo.",
+        "Adoptar as medidas necessárias para que os outros se apercebam da sua presença.",
+        "Colocar um sinal de pré-sinalização de perigo 10 metros à retaguarda do veículo."
       ],
       "correctAnswer": 3
     },
     {
-      "id": 80,
-      "question": "[EXEMPLO] Pergunta 5 do Teste 4 - substituir pela pergunta real",
+      "id": 79,
+      "question": "O que deve fazer o condutor que circula por uma auto-estrada?",
+      "image": "/images/questions/q079.jpg",
       "options": [
-        "Alternativa A (exemplo)",
-        "Alternativa B (exemplo)",
-        "Alternativa C (exemplo)"
+        "Aumentar a distância de segurança, por se seguir a velocidades mais elevadas.",
+        "Diminuir a distância de segurança, por se seguir a velocidades elevadas.",
+        "Circular pela via de trânsito mais à direita, ainda que a via da esquerda se encontre livre de trânsito."
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 80,
+      "question": "O que indica o sinal luminoso?",
+      "image": "/images/questions/q080.jpg",
+      "options": [
+        "Acesso ou passagem interdito.",
+        "Acesso ou passagem autorizado.",
+        "Acesso ou passagem condicionado."
       ],
       "correctAnswer": 1
     },
     {
       "id": 81,
-      "question": "[EXEMPLO] Pergunta 6 do Teste 4 - substituir pela pergunta real",
+      "question": "A luz de cruzamento (médios), destina-se a iluminar a via para frente do veículo numa distância até:",
+      "image": "/images/questions/q081.jpg",
       "options": [
-        "Alternativa A (exemplo)",
-        "Alternativa B (exemplo)",
-        "Alternativa C (exemplo)"
-      ],
-      "correctAnswer": 2
-    },
-    {
-      "id": 82,
-      "question": "[EXEMPLO] Pergunta 7 do Teste 4 - substituir pela pergunta real",
-      "options": [
-        "Alternativa A (exemplo)",
-        "Alternativa B (exemplo)",
-        "Alternativa C (exemplo)"
-      ],
-      "correctAnswer": 3
-    },
-    {
-      "id": 83,
-      "question": "[EXEMPLO] Pergunta 8 do Teste 4 - substituir pela pergunta real",
-      "options": [
-        "Alternativa A (exemplo)",
-        "Alternativa B (exemplo)",
-        "Alternativa C (exemplo)"
+        "30 metros.",
+        "40 metros.",
+        "50 metros.",
+        "60 metros."
       ],
       "correctAnswer": 1
     },
     {
-      "id": 84,
-      "question": "[EXEMPLO] Pergunta 9 do Teste 4 - substituir pela pergunta real",
+      "id": 82,
+      "question": "Que indica a marca rodoviária?",
+      "image": "/images/questions/q082.jpg",
       "options": [
-        "Alternativa A (exemplo)",
-        "Alternativa B (exemplo)",
-        "Alternativa C (exemplo)"
+        "Linha de cedência de prioridade com símbolo triangular.",
+        "Linha de paragem obrigatória com stop.",
+        "Linha de paragem obrigatória."
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 83,
+      "question": "Um torniquete é...",
+      "image": "/images/questions/q083.jpg",
+      "options": [
+        "um pedaço de pau curto amarrado em torno de um membro.",
+        "um pedaço de papel onde se menciona a parte do corpo que foi amarrada.",
+        "uma tira larga de pano, amarrada firmemente em torno de um membro.",
+        "uma peça de madeira, utilizada para aliviar a dor da vítima de acidente."
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 84,
+      "question": "Podem ser submetidos às provas para a detecção de álcool ou substâncias estupefacientes ou psicotrópicas:",
+      "image": "/images/questions/q084.jpg",
+      "options": [
+        "Apenas os condutores de veículos automóveis.",
+        "Os peões, sempre que sejam intervenientes em acidentes de trânsito e os condutores.",
+        "Todos os condutores e peões que transitem pela via pública.",
+        "Só os condutores que sejam intervenientes em acidentes de trânsito."
       ],
       "correctAnswer": 2
     },
     {
       "id": 85,
-      "question": "[EXEMPLO] Pergunta 10 do Teste 4 - substituir pela pergunta real",
+      "question": "Fora das localidades, os condutores de ciclomotores e quadriciclos, não devem exceder a velocidade instantânea de:",
+      "image": "/images/questions/q085.jpg",
       "options": [
-        "Alternativa A (exemplo)",
-        "Alternativa B (exemplo)",
-        "Alternativa C (exemplo)"
+        "50 km/h.",
+        "40 km/h.",
+        "45 km/h.",
+        "35 km/h."
       ],
       "correctAnswer": 3
     },
     {
       "id": 86,
-      "question": "[EXEMPLO] Pergunta 11 do Teste 4 - substituir pela pergunta real",
+      "question": "Que veículos devem ter o seguro de responsabilidade civil para transitar na via pública?",
+      "image": "/images/questions/q086.jpg",
       "options": [
-        "Alternativa A (exemplo)",
-        "Alternativa B (exemplo)",
-        "Alternativa C (exemplo)"
-      ],
-      "correctAnswer": 1
-    },
-    {
-      "id": 87,
-      "question": "[EXEMPLO] Pergunta 12 do Teste 4 - substituir pela pergunta real",
-      "options": [
-        "Alternativa A (exemplo)",
-        "Alternativa B (exemplo)",
-        "Alternativa C (exemplo)"
+        "Todos os veículos.",
+        "Os veículos a motor.",
+        "Só os ciclomotores.",
+        "Apenas os veículos automóveis."
       ],
       "correctAnswer": 2
     },
     {
-      "id": 88,
-      "question": "[EXEMPLO] Pergunta 13 do Teste 4 - substituir pela pergunta real",
+      "id": 87,
+      "question": "Qual é a função do cinto de segurança de um veículo?",
+      "image": "/images/questions/q087.jpg",
       "options": [
-        "Alternativa A (exemplo)",
-        "Alternativa B (exemplo)",
-        "Alternativa C (exemplo)"
+        "Reter e proteger os ocupantes numa colisão.",
+        "Manter os ocupantes sentados na posição correcta.",
+        "Permitir que os ocupantes se desloquem sobre o assento em caso de acidente.",
+        "Apenas impedir as lesões do condutor em caso de capotagem."
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 88,
+      "question": "Para garantir uma proteção adequada, os sistemas de retenção de crianças devem ser:",
+      "image": "/images/questions/q088.jpg",
+      "options": [
+        "Da cor dos estofos do veículo.",
+        "Colocados sem cautela em cima dos bancos do veículo.",
+        "Adequados ao tamanho e peso da criança."
       ],
       "correctAnswer": 3
     },
     {
       "id": 89,
-      "question": "[EXEMPLO] Pergunta 14 do Teste 4 - substituir pela pergunta real",
+      "question": "É perigoso conduzir quando o condutor está cansado?",
+      "image": "/images/questions/q089.jpg",
       "options": [
-        "Alternativa A (exemplo)",
-        "Alternativa B (exemplo)",
-        "Alternativa C (exemplo)"
-      ],
-      "correctAnswer": 1
-    },
-    {
-      "id": 90,
-      "question": "[EXEMPLO] Pergunta 15 do Teste 4 - substituir pela pergunta real",
-      "options": [
-        "Alternativa A (exemplo)",
-        "Alternativa B (exemplo)",
-        "Alternativa C (exemplo)"
+        "Não há perigo, já que o cansaço relaxa.",
+        "Sim, porque o condutor demora mais tempo a reagir.",
+        "Não, porque se conduz mais devagar.",
+        "Sim, mais só quando se conduz dentro das localidades."
       ],
       "correctAnswer": 2
     },
     {
-      "id": 91,
-      "question": "[EXEMPLO] Pergunta 16 do Teste 4 - substituir pela pergunta real",
+      "id": 90,
+      "question": "O que indica o sinal?",
+      "image": "/images/questions/q090.jpg",
       "options": [
-        "Alternativa A (exemplo)",
-        "Alternativa B (exemplo)",
-        "Alternativa C (exemplo)"
+        "Indica a existência de uma via rápida.",
+        "Indica a existência de uma via de sentido único.",
+        "Indica a existência de uma Auto-Estrada."
       ],
       "correctAnswer": 3
     },
     {
-      "id": 92,
-      "question": "[EXEMPLO] Pergunta 17 do Teste 4 - substituir pela pergunta real",
+      "id": 91,
+      "question": "O que significa responsabilidade moral?",
+      "image": "/images/questions/q091.jpg",
       "options": [
-        "Alternativa A (exemplo)",
-        "Alternativa B (exemplo)",
-        "Alternativa C (exemplo)"
+        "Responder perante o Tribunal.",
+        "Responder pelos seus próprios actos.",
+        "Prestar contas perante os membros da sociedade."
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 92,
+      "question": "O que indica o sinal?",
+      "image": "/images/questions/q092.jpg",
+      "options": [
+        "Via obrigatória para veículos que transportam substâncias perigosas.",
+        "Fim da proibição de circulação de veículos que transportam substâncias perigosas.",
+        "Via obrigatória para automóveis pesados."
       ],
       "correctAnswer": 1
     },
     {
       "id": 93,
-      "question": "[EXEMPLO] Pergunta 18 do Teste 4 - substituir pela pergunta real",
+      "question": "Nesta situação, quem tem prioridade de passagem?",
+      "image": "/images/questions/q093.jpg",
       "options": [
-        "Alternativa A (exemplo)",
-        "Alternativa B (exemplo)",
-        "Alternativa C (exemplo)"
+        "O condutor que entra na rotunda.",
+        "O condutor que chegar primeiro.",
+        "O condutor que circula dentro da rotunda.",
+        "O condutor que circule com uma velocidade mais elevada."
       ],
-      "correctAnswer": 2
+      "correctAnswer": 3
     },
     {
       "id": 94,
-      "question": "[EXEMPLO] Pergunta 19 do Teste 4 - substituir pela pergunta real",
+      "question": "Fumar enquanto conduz...",
+      "image": "/images/questions/q094.jpg",
       "options": [
-        "Alternativa A (exemplo)",
-        "Alternativa B (exemplo)",
-        "Alternativa C (exemplo)"
+        "é aconselhável, pois ajuda a manter a atenção.",
+        "é proibido.",
+        "pode afectar a atenção na condução.",
+        "reduz a agressividade do condutor."
       ],
       "correctAnswer": 3
     },
     {
       "id": 95,
-      "question": "[EXEMPLO] Pergunta 20 do Teste 4 - substituir pela pergunta real",
+      "question": "O que indica o sinal?",
+      "image": "/images/questions/q095.jpg",
       "options": [
-        "Alternativa A (exemplo)",
-        "Alternativa B (exemplo)",
-        "Alternativa C (exemplo)"
+        "Estacionamento proibido.",
+        "Paragem e estacionamento proibidos.",
+        "Estacionamento condicionado."
       ],
-      "correctAnswer": 1
+      "correctAnswer": 2
     },
     {
       "id": 96,
-      "question": "[EXEMPLO] Pergunta 21 do Teste 4 - substituir pela pergunta real",
+      "question": "Na situação apresentada, pode ultrapassar o veículo pela esquerda?",
+      "image": "/images/questions/q096.jpg",
       "options": [
-        "Alternativa A (exemplo)",
-        "Alternativa B (exemplo)",
-        "Alternativa C (exemplo)"
+        "Sim, se esse veículo circula por baixo do limite máximo de velocidade.",
+        "Não.",
+        "Sim, pode-se sempre ultrapassar pela esquerda.",
+        "Sim, porque a linha é descontinua."
       ],
       "correctAnswer": 2
     },
     {
       "id": 97,
-      "question": "[EXEMPLO] Pergunta 22 do Teste 4 - substituir pela pergunta real",
+      "question": "O que indica o sinal?",
+      "image": "/images/questions/q097.jpg",
       "options": [
-        "Alternativa A (exemplo)",
-        "Alternativa B (exemplo)",
-        "Alternativa C (exemplo)"
+        "Proibição de circulação de peões.",
+        "Prioridade de passagem para peões.",
+        "Proibição de passagem de peões.",
+        "Pista obrigatória para peões."
       ],
-      "correctAnswer": 3
+      "correctAnswer": 2
     },
     {
       "id": 98,
-      "question": "[EXEMPLO] Pergunta 23 do Teste 4 - substituir pela pergunta real",
+      "question": "O que indica o sinal?",
+      "image": "/images/questions/q098.jpg",
       "options": [
-        "Alternativa A (exemplo)",
-        "Alternativa B (exemplo)",
-        "Alternativa C (exemplo)"
+        "Sinalização luminosa em manutenção.",
+        "Sinalização luminosa.",
+        "Passagem de nível."
       ],
       "correctAnswer": 1
     },
     {
       "id": 99,
-      "question": "[EXEMPLO] Pergunta 24 do Teste 4 - substituir pela pergunta real",
+      "question": "Posso mudar de direcção para a direita nesta situação?",
+      "image": "/images/questions/q099.jpg",
       "options": [
-        "Alternativa A (exemplo)",
-        "Alternativa B (exemplo)",
-        "Alternativa C (exemplo)"
+        "Sim, desde que o assinale com a devida antecedência.",
+        "Sim, porque não há nenhuma sinalização que o impeça.",
+        "Não, porque não é possível assegurar-se que a manobra pode ser realizada sem perigo."
       ],
-      "correctAnswer": 2
+      "correctAnswer": 3
     },
     {
       "id": 100,
-      "question": "[EXEMPLO] Pergunta 25 do Teste 4 - substituir pela pergunta real",
+      "question": "Diante do sinal, o condutor fica a saber que:",
+      "image": "/images/questions/q100.jpg",
       "options": [
-        "Alternativa A (exemplo)",
-        "Alternativa B (exemplo)",
-        "Alternativa C (exemplo)"
+        "Não pode utilizar os sinais sonoros.",
+        "Deve utilizar os sinais sonoros.",
+        "É obrigado a desligar as luzes de estrada."
       ],
-      "correctAnswer": 3
+      "correctAnswer": 1
     }
   ]
 }

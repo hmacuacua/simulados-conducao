@@ -42,12 +42,12 @@ const SINAL_SVG = '<svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" c
     h('div', { class: 'wrap rodape-grid' },
       h('div', {},
         h('strong', { class: 'rodape-nome' }, SITE_NAME),
-        h('p', {}, 'Prepara-te para o exame de condução com perguntas baseadas no material de estudo da INATTER.')),
+        h('p', {}, 'Prepara-te para o exame de condução com perguntas baseadas no material de estudo da INATRO.')),
       h('div', {},
         h('strong', {}, 'Navegar'),
         h('a', { href: '/' }, 'Início'),
         h('a', { href: '/testes.html' }, 'Todos os testes'))),
-    h('div', { class: 'wrap copy' }, `© ${new Date().getFullYear()} ${SITE_NAME}. Plataforma independente de estudo, sem ligação oficial à INATTER.`));
+    h('div', { class: 'wrap copy' }, `© ${new Date().getFullYear()} ${SITE_NAME}. Plataforma independente de estudo, sem ligação oficial à INATRO.`));
 
   document.body.prepend(topo);
   document.body.append(rodape);
