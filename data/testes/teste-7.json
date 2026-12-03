@@ -1,0 +1,288 @@
+{
+  "questions": [
+    {
+      "id": 151,
+      "question": "O que indica o sinal?",
+      "image": "/images/questions/q151.jpg",
+      "options": [
+        "A presença de cancela motorizada ao centro.",
+        "A presença de entroncamento oblíquo à esquerda.",
+        "A presença de ponte móvel."
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 152,
+      "question": "Se o condutor sofre de uma doença, o que deve fazer para reduzir o risco de ter um acidente?",
+      "image": "/images/questions/q152.jpg",
+      "options": [
+        "Interromper a medicação que estiver a tomar, se tem que conduzir.",
+        "Deixar de conduzir em todos os casos.",
+        "Conhecer os efeitos secundários dos medicamentos.",
+        "Ignorar os sintomas para evitar distracções."
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 153,
+      "question": "Nos veículos destinados ao transporte de passageiros ou mistos...",
+      "image": "/images/questions/q153.jpg",
+      "options": [
+        "a carga deve estar arrumada por forma a que seja devidamente assegurado o equilíbrio do veículo.",
+        "a carga pode ocultar a matrícula e os dispositivos de sinalização e iluminação.",
+        "a carga deve colocar-se na parte reservada aos passageiros, mesmo que reduza a visibilidade do condutor.",
+        "a carga pode ultrapassar os contornos do veículo."
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 155,
+      "question": "Os sistemas de segurança passiva dos veículos...",
+      "image": "/images/questions/q155.jpg",
+      "options": [
+        "não são eficazes para reduzir as consequências dos acidentes.",
+        "devem ser utilizados correctamente, porque o seu mau uso pode ser perigoso.",
+        "evitam os acidentes.",
+        "têm uma manutenção muito cara e complexa."
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 156,
+      "question": "A recolha de informação é afectada pela condução nocturna. Assim, de noite devo:",
+      "image": "/images/questions/q156.jpg",
+      "options": [
+        "Aumentar um pouco a velocidade.",
+        "Manter a mesma velocidade.",
+        "Moderar a velocidade.",
+        "Circular muito devagar."
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 157,
+      "question": "Os peões podem transitar pela faixa de rodagem nesta estrada?",
+      "image": "/images/questions/q157.jpg",
+      "options": [
+        "Não, nesta estrada não podem transitar, já que não tem bermas.",
+        "Sim e devem fazê-lo pela esquerda da faixa de rodagem, em relação ao seu sentido de marcha.",
+        "Sim, com prudência e por forma a não prejudicar o trânsito de veículos.",
+        "Sim, mais só quando necessitem atravessar."
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 158,
+      "question": "Que devem fazer os condutores se o sinal luminoso desta intersecção está avariado?",
+      "image": "/images/questions/q158.jpg",
+      "options": [
+        "Ceder a passagem a todos os condutores que se apresentem pela via transversal.",
+        "Ceder a passagem aos condutores que se apresentem pela direita.",
+        "Ceder a passagem aos condutores que se apresentem pela esquerda.",
+        "Continuar a marcha, já que tenho prioridade de passagem."
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 159,
+      "question": "Factores de risco serão:",
+      "image": "/images/questions/q159.jpg",
+      "options": [
+        "Todos os elementos exteriores a um veículo que possam provocar riscos na pintura.",
+        "Todas as marcas rodoviárias que contenham riscos.",
+        "Todos os factores que aumentem o risco de acidente.",
+        "Todos os factores externos ao condutor."
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 160,
+      "question": "É proibido parar ou estacionar, fora das localidades:",
+      "image": "/images/questions/q160.jpg",
+      "options": [
+        "A menos de 50 m dos cruzamentos, entroncamentos, curvas ou lombas de visibilidade reduzida.",
+        "A menos de 30 m dos cruzamentos, entroncamentos, curvas ou lombas de visibilidade reduzida;",
+        "A menos de 10 m dos cruzamentos, entroncamentos, curvas ou lombas de visibilidade reduzida;",
+        "A menos de 20 m dos cruzamentos, entroncamentos, curvas ou lombas de visibilidade reduzida;"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 161,
+      "question": "O significado deste sinal é:",
+      "image": "/images/questions/q161.jpg",
+      "options": [
+        "Entroncamento agudo da direita.",
+        "Fim de duas vias.",
+        "Fim de via à esquerda.",
+        "Fim de via à direita."
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 162,
+      "question": "O sono pode provocar um accidente durante o dia?",
+      "image": "/images/questions/q162.jpg",
+      "options": [
+        "Não, esse tipo de acidentes só acontecem à noite.",
+        "Sim, mas só se conduz sob a influência de álcool.",
+        "Sim, os acidentes motivados pelo sono também acontecem durante o dia.",
+        "Sim, mas apenas durante as primeiras horas da manhã."
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 163,
+      "question": "O uso do cinto de segurança nos assentos traseiros...",
+      "image": "/images/questions/q163.jpg",
+      "options": [
+        "só são obrigatórios fora das localidades.",
+        "são da exclusiva responsabilidade dos ocupantes, já que num acidente seriam os únicos afectados.",
+        "podem salvar a vida aos seus ocupantes e impedem que eles causem lesões graves aos outros passageiros.",
+        "não é obrigatório, mas é aconselhável."
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 164,
+      "question": "O condutor que pretenda mudar de direcção para a esquerda deve:",
+      "image": "/images/questions/q164.jpg",
+      "options": [
+        "Aproximar-se, com a necessária antecedência, da margem direita da faixa de rodagem e efectuar a manobra no trajecto mais curto.",
+        "Aproximar-se, com a necessária antecedência, da margem esquerda da faixa de rodagem e efectuar a manobra no trajecto mais longo.",
+        "Aproximar-se, com a necessária antecedência, da margem esquerda da faixa de rodagem e efectuar a manobra no trajecto mais curto.",
+        "Aproximar-se, com a necessária antecedência, do eixo da via e efectuar a manobra no trajecto mais curto."
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 165,
+      "question": "O que indica o sinal?",
+      "image": "/images/questions/q165.jpg",
+      "options": [
+        "Trânsito proibido a veículos automóveis e motociclos com carro.",
+        "Trânsito proibido a automóveis ligeiros de passageiros.",
+        "Trânsito proibido à Táxis."
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 166,
+      "question": "O que indica o sinal de interesse turístico?",
+      "image": "/images/questions/q166.jpg",
+      "options": [
+        "Lugar histórico e genérico.",
+        "Reserva florestal.",
+        "Parque de campismo."
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 167,
+      "question": "A definição de parque de estacionamento é:",
+      "image": "/images/questions/q167.jpg",
+      "options": [
+        "Local exclusivamente destinado ao descanso dos condutores.",
+        "Local exclusivamente destinado às cargas e descargas dos veículos.",
+        "Local exclusivamente destinado ao estacionamento de veículos.",
+        "Local exclusivamente destinado a manutenção e reparação dos veículos."
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 168,
+      "question": "Existe algum truque para conseguir eliminar o álcool do corpo do condutor, de uma forma mais rápida?",
+      "image": "/images/questions/q168.jpg",
+      "options": [
+        "Sim, dormir um pouco.",
+        "Sim, tomar doces.",
+        "Não.",
+        "Consumir alguma substância psicotrópica, como cannabis ou cocaína."
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 169,
+      "question": "O significado deste sinal é:",
+      "image": "/images/questions/q169.jpg",
+      "options": [
+        "Entroncamento divergente para a esquerda.",
+        "Entroncamento agudo para a esquerda.",
+        "Entroncamento agudo para a direita.",
+        "Entroncamento divergente para a direita."
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 170,
+      "question": "A capacidade de o condutor prever e antecipar aumenta:",
+      "image": "/images/questions/q170.jpg",
+      "options": [
+        "Com a categoria do veículo.",
+        "Com a velocidade do veículo.",
+        "Com a experiência.",
+        "Com a idade do condutor."
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 171,
+      "question": "Excepto o disposto em regulamentos locais e em caso de manifesta necessidade:",
+      "image": "/images/questions/q171.jpg",
+      "options": [
+        "Pode utilizar-se o lado direito da faixa de rodagem para ultrapassar ou mudar de direcção.",
+        "Pode utilizar-se o lado direito da faixa de rodagem para estacionar.",
+        "Pode utilizar-se o lado direito da faixa de rodagem para a manobra de marcha atrás.",
+        "Pode utilizar-se o lado direito da faixa de rodagem para conduzir a grande velocidade."
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 172,
+      "question": "O que indica o sinal?",
+      "image": "/images/questions/q172.jpg",
+      "options": [
+        "Passagem estreita.",
+        "Ponte estreita.",
+        "Entroncamentos sucessivos."
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 173,
+      "question": "Qual é a função do cinto de segurança de um veículo?",
+      "image": "/images/questions/q173.jpg",
+      "options": [
+        "Manter os ocupantes sentados na posição correcta.",
+        "Permitir que os ocupantes se desloquem sobre o assento em caso de acidente.",
+        "Reter e proteger os ocupantes numa colisão.",
+        "Apenas impedir as lesões do condutor em caso de capotagem."
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 174,
+      "question": "Em épocas de nevoeiro (cacimba), deve manter:",
+      "image": "/images/questions/q174.jpg",
+      "options": [
+        "As escovas limpa-vidros funcionais, água no depósito do limpa pára-brisas e o aquecimento ou o ar condicionado a ventilar contra o pára-brisas.",
+        "Os vidros e os filtros de óleo sempre limpos.",
+        "O interior do veículo bem aquecido.",
+        "As escovas limpa-vidros funcionais, água no depósito do limpa pára-brisas e o aquecimento ou o ar condicionado desligados para não prejudicar o pára-brisas."
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 175,
+      "question": "Que efeitos tem a fadiga na condução?",
+      "image": "/images/questions/q175.jpg",
+      "options": [
+        "Reduz o tempo de reacção do condutor.",
+        "Reduz a capacidade de concentração e a segurança.",
+        "Diminui a sensibilidade ao encandeamento.",
+        "Melhora a atenção do condutor."
+      ],
+      "correctAnswer": 2
+    }
+  ]
+}

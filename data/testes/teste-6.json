@@ -1,0 +1,294 @@
+{
+  "questions": [
+    {
+      "id": 126,
+      "question": "Nas vias públicas, os peões devem transitar...",
+      "image": "/images/questions/q126.jpg",
+      "options": [
+        "pelos passeios, pistas ou passagens a eles destinados ou, se não existirem, pelas bermas.",
+        "pela faixa de rodagem, mesmo que existam bermas.",
+        "sempre pelas bermas, mesmo que existam pistas especiais destinadas a eles.",
+        "pelos passeios, se empurram um veículo de tracção manual."
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 127,
+      "question": "São evitáveis os acidentes de viação?",
+      "image": "/images/questions/q127.jpg",
+      "options": [
+        "Não, porque os acidentes ocorrem por acaso.",
+        "Sim, podemos aprender a evitá-los e a reduzir as suas consequências.",
+        "Sim, mas só se o estado das estradas melhorar.",
+        "Sim, excepto os causados pelo mau estado dos pneus."
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 128,
+      "question": "Ao travar, o que é que pode acontecer se os travões actuarem de forma desigual sobre as rodas do mesmo eixo?",
+      "image": "/images/questions/q128.jpg",
+      "options": [
+        "As rodas bloqueiam.",
+        "O veículo altera a sua trajectória.",
+        "A distância de paragem diminui.",
+        "Melhora a estabilidade do veículo."
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 129,
+      "question": "O que indica o sinal?",
+      "image": "/images/questions/q129.jpg",
+      "options": [
+        "Fim da proibição de circulação de tractores agrícolas.",
+        "Trânsito proibido a veículos de construção.",
+        "Trânsito proibido a tractores agrícolas."
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 130,
+      "question": "Se pretender inverter o sentido de marcha numa via cuja largura não permite fazê-lo sem prejudicar o trânsito, deve:",
+      "image": "/images/questions/q130.jpg",
+      "options": [
+        "Inverter o sentido de marcha com o menor número de manobras possíveis.",
+        "Parar o veículo perto do eixo da via e esperar até que não haja tráfego.",
+        "Continuar até encontrar um local adequado onde não prejudique o trânsito.",
+        "Fazer a manobra, mesmo que prejudique o trânsito."
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 131,
+      "question": "O condutor, quando mude de direcção, tem que ceder passagem aos peões que estejam a atravessar a faixa de rodagem?",
+      "image": "/images/questions/q131.jpg",
+      "options": [
+        "Não.",
+        "Sim, mas só aos que o façam pela passagem para peões.",
+        "Sim."
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 132,
+      "question": "De que modo, o consumo de álcool altera o comportamento do condutor?",
+      "image": "/images/questions/q132.jpg",
+      "options": [
+        "Diminui o seu tempo de reacção.",
+        "Aumenta a autoconfiança, e por isso aumentam os riscos.",
+        "Diminui os seus erros na condução.",
+        "Reduz a sua agressividade na condução."
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 133,
+      "question": "O que indica o sinal?",
+      "image": "/images/questions/q133.jpg",
+      "options": [
+        "Trânsito proibido a senhoras.",
+        "Paragem proibida.",
+        "Paragem obrigatória.",
+        "Fim da proibição de estacionamento."
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 134,
+      "question": "O que indica o sinal?",
+      "image": "/images/questions/q134.jpg",
+      "options": [
+        "Passagem de peões.",
+        "Pista obrigatória para peões.",
+        "Passagem desnivelada para peões."
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 135,
+      "question": "Pode uma criança com idade inferior a 3 anos viajar no banco da frente do automóvel?",
+      "image": "/images/questions/q135.jpg",
+      "options": [
+        "Sim, utilizando um sistema de retenção virado para a retaguarda e com a almofada de ar frontal (airbag) do lado do passageiro desactivado.",
+        "Sim, sempre que utilize o cinto de segurança.",
+        "Não, em nenhum caso.",
+        "Sim, quando o automóvel não tenha nenhum cinto de segurança."
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 136,
+      "question": "Considera-se sob influência de álcool, o condutor que apresente uma taxa de álcool igual ou superior a:",
+      "image": "/images/questions/q136.jpg",
+      "options": [
+        "0.3 mg/l no teste de ar expirado, ou de 0.6 mg/l, em teste sanguíneo.",
+        "0.1 mg/l no teste de ar expirado, ou de 0.3 mg/l em teste sanguíneo.",
+        "0.6 mg/l no teste de ar expirado, ou de 0.9 mg/l em teste sanguíneo."
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 137,
+      "question": "O que se entende por inconsciência?",
+      "image": "/images/questions/q137.jpg",
+      "options": [
+        "O estado em que o peito da vítima de acidente de viação, desce e sobe regularmente.",
+        "O estado no qual o cérebro não está a funcionar bem.",
+        "A perda de sangue, resultante da abertura dos vasos sanguíneos.",
+        "O aumento da frequência das pulsações por minuto."
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 138,
+      "question": "Em caso de avaria, os sinais de pre-sinalização de perigo devem colocar-se por forma a ficar bem visíveis a uma distância de...",
+      "image": "/images/questions/q138.jpg",
+      "options": [
+        "pelo menos 50 metros.",
+        "pelo menos 100 metros.",
+        "pelo menos 25 metros.",
+        "10 metros."
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 139,
+      "question": "Deve ter alguma precaução especial quando circula dentro das localidades?",
+      "image": "/images/questions/q139.jpg",
+      "options": [
+        "Não.",
+        "Sim, utilizar os sinais sonoros quando se aproximar de peões.",
+        "Sim, moderar a velocidade, especialmente nas vias marginadas por edificações.",
+        "Sim, apenas não ficar imobilizado nos cruzamentos ou entroncamentos."
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 140,
+      "question": "O que indica a marca rodoviária amarela?",
+      "image": "/images/questions/q140.jpg",
+      "options": [
+        "Proibição de paragem.",
+        "Estacionamento condicionado.",
+        "Proibição de estacionamento."
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 141,
+      "question": "O que indica o sinal de perigo?",
+      "image": "/images/questions/q141.jpg",
+      "options": [
+        "Controlo policial por pirilampos.",
+        "Aproximação de uma estrada com prioridade.",
+        "Sinalização luminosa."
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 142,
+      "question": "Nesta via de dois sentidos, posso ultrapassar o veículo azul que assinala a sua intenção de ultrapassar o veículo que o precede?",
+      "image": "/images/questions/q142.jpg",
+      "options": [
+        "Sim, pela direita.",
+        "Não.",
+        "Sim, pela esquerda.",
+        "Sim, se existir espaço suficiente para os três na faixa de rodagem."
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 143,
+      "question": "Das siguentes, qual ou quais não fazem parte das virtudes profissionais necessárias para a boa condução de veículos automóveis:",
+      "image": "/images/questions/q143.jpg",
+      "options": [
+        "Responsabilidade.",
+        "Egoísmo.",
+        "Cortesia e boas maneiras.",
+        "Honestidade."
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 144,
+      "question": "O que indica o sinal?",
+      "image": "/images/questions/q144.jpg",
+      "options": [
+        "Obrigação de circular à velocidade mínima de 60 km/h na fila à direita.",
+        "Proibição de circular à velocidade máxima de 60 km/h na fila à direita.",
+        "Obrigação de circular à velocidade mínima de 60 km/h na fila à esquerda."
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 145,
+      "question": "O sono pode provocar um accidente durante o dia?",
+      "image": "/images/questions/q145.jpg",
+      "options": [
+        "Não, esse tipo de acidentes só acontecem à noite.",
+        "Sim, os acidentes motivados pelo sono também acontecem durante o dia.",
+        "Sim, mas só se conduz sob a influência de álcool.",
+        "Sim, mas apenas durante as primeiras horas da manhã."
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 146,
+      "question": "O condutor, pode fazer a verificação do nível do óleo no motor do veículo?",
+      "image": "/images/questions/q146.jpg",
+      "options": [
+        "Sim, desde que mantenha o motor do veículo a trabalhar.",
+        "Não, apenas técnicos especializados o podem fazer.",
+        "Sim, desde que saiba a forma correcta de verificação."
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 147,
+      "question": "O que indica o sinal?",
+      "image": "/images/questions/q147.jpg",
+      "options": [
+        "Pista obrigatória para veículos de tracção manual.",
+        "Pista obrigatória para veículos de tracção animal.",
+        "Pista obrigatória para cavaleiros."
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 148,
+      "question": "Para a iluminação da via, os condutores devem ligar as luzes de:",
+      "image": "/images/questions/q148.jpg",
+      "options": [
+        "Médios ou máximos.",
+        "Mínimos ou máximos.",
+        "Mínimos ou médios."
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 149,
+      "question": "Os condutores de motociclos simples, fora das localidades, não devem exceder a velocidade instantânea de:",
+      "image": "/images/questions/q149.jpg",
+      "options": [
+        "90 km/h.",
+        "60 km/h.",
+        "70 km/h.",
+        "80 km/h."
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 150,
+      "question": "Uma mulher grávida, é obrigada a usar o cinto de segurança?",
+      "image": "/images/questions/q150.jpg",
+      "options": [
+        "Não, porque é prejudicial para a criança.",
+        "Sim e é muito importante que esteja bem colocado porque senão, tanto ela como a criança, podem sofrer lesões graves em caso de acidente.",
+        "Não é obrigatório, mas é aconselhável.",
+        "Sim, mas apenas fora das cidades."
+      ],
+      "correctAnswer": 2
+    }
+  ]
+}

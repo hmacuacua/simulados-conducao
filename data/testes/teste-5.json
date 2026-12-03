@@ -2,253 +2,292 @@
   "questions": [
     {
       "id": 101,
-      "question": "[EXEMPLO] Pergunta 1 do Teste 5 - substituir pela pergunta real",
+      "question": "Não sendo o homem um ser isolado, mas sim que vive em contacto com pessoas iguais a si, os deveres para com os seus semelhantes podem ser:",
+      "image": "/images/questions/q101.jpg",
       "options": [
-        "Alternativa A (exemplo)",
-        "Alternativa B (exemplo)",
-        "Alternativa C (exemplo)"
+        "De respeito e de liberdade.",
+        "De dignidade e de integridade física.",
+        "De justiça e de caridade."
       ],
-      "correctAnswer": 1
+      "correctAnswer": 3
     },
     {
       "id": 102,
-      "question": "[EXEMPLO] Pergunta 2 do Teste 5 - substituir pela pergunta real",
+      "question": "O que indica o sinal luminoso?",
+      "image": "/images/questions/q102.jpg",
       "options": [
-        "Alternativa A (exemplo)",
-        "Alternativa B (exemplo)",
-        "Alternativa C (exemplo)"
+        "Acesso ou passagem autorizado.",
+        "Acesso ou passagem interdito.",
+        "Acesso ou passagem condicionado."
       ],
-      "correctAnswer": 2
+      "correctAnswer": 3
     },
     {
       "id": 103,
-      "question": "[EXEMPLO] Pergunta 3 do Teste 5 - substituir pela pergunta real",
+      "question": "Que indica a marca rodoviária?",
+      "image": "/images/questions/q103.jpg",
       "options": [
-        "Alternativa A (exemplo)",
-        "Alternativa B (exemplo)",
-        "Alternativa C (exemplo)"
+        "Passagem para peões.",
+        "Passagem para ciclistas.",
+        "Linha de cedência de prioridade."
       ],
-      "correctAnswer": 3
+      "correctAnswer": 1
     },
     {
       "id": 104,
-      "question": "[EXEMPLO] Pergunta 4 do Teste 5 - substituir pela pergunta real",
+      "question": "A ingestão de bebidas alcoólicas, mesmo que em pequenas quantidades, pode ter como consequência:",
+      "image": "/images/questions/q104.jpg",
       "options": [
-        "Alternativa A (exemplo)",
-        "Alternativa B (exemplo)",
-        "Alternativa C (exemplo)"
+        "Diminuição do tempo de reacção e da distância de paragem.",
+        "Aumento do tempo de reacção e da distância de paragem.",
+        "Aumento do tempo de reacção, mas não da distância de paragem.",
+        "Maior concentração na tarefa da condução."
       ],
-      "correctAnswer": 1
+      "correctAnswer": 2
     },
     {
       "id": 105,
-      "question": "[EXEMPLO] Pergunta 5 do Teste 5 - substituir pela pergunta real",
+      "question": "Os automóveis ligeiros de passageiros, devem estar equipados com sinais de pré-sinalização de perigo?",
+      "image": "/images/questions/q105.jpg",
       "options": [
-        "Alternativa A (exemplo)",
-        "Alternativa B (exemplo)",
-        "Alternativa C (exemplo)"
+        "Sim, um colete reflector e um triangulo de pré-sinalização de perigo.",
+        "Não.",
+        "Sim, dois triangulos de pré-sinalização de perigo e um colete reflector.",
+        "Sim, apenas são obrigatórios dois triangulos de pré-sinalização de perigo."
       ],
-      "correctAnswer": 2
+      "correctAnswer": 3
     },
     {
       "id": 106,
-      "question": "[EXEMPLO] Pergunta 6 do Teste 5 - substituir pela pergunta real",
+      "question": "O condutor do veículo amarelo ao mudar de direcção para a direita, a quem deve ceder a passagem?",
+      "image": "/images/questions/q106.jpg",
       "options": [
-        "Alternativa A (exemplo)",
-        "Alternativa B (exemplo)",
-        "Alternativa C (exemplo)"
+        "Apenas aos condutores que se apresentem pela direita.",
+        "Aos que circulam em sentido contrário e pretendam seguir em frente ou mudar de direcção para a esquerda.",
+        "A todos os condutores que circulem pela via transversal.",
+        "Só aos condutores que circulam em sentido contrário e sigam em frente."
       ],
-      "correctAnswer": 3
+      "correctAnswer": 2
     },
     {
       "id": 107,
-      "question": "[EXEMPLO] Pergunta 7 do Teste 5 - substituir pela pergunta real",
+      "question": "Uma criança de 8 anos, como deve viajar num automóvel equipado com cintos de segurança em todos os lugares?",
+      "image": "/images/questions/q107.jpg",
       "options": [
-        "Alternativa A (exemplo)",
-        "Alternativa B (exemplo)",
-        "Alternativa C (exemplo)"
-      ],
-      "correctAnswer": 1
-    },
-    {
-      "id": 108,
-      "question": "[EXEMPLO] Pergunta 8 do Teste 5 - substituir pela pergunta real",
-      "options": [
-        "Alternativa A (exemplo)",
-        "Alternativa B (exemplo)",
-        "Alternativa C (exemplo)"
+        "No banco da frente, com um sistema de retenção homologado e adaptado ao seu tamanho e peso.",
+        "No banco da retaguarda, com um sistema de retenção homologado e adaptado ao seu tamanho e peso.",
+        "É indiferente, sempre que utilize um sistema de retenção homologado e adaptado ao seu tamanho e peso.",
+        "Basta utilizar o cinto de segurança do banco da retaguarda."
       ],
       "correctAnswer": 2
     },
     {
-      "id": 109,
-      "question": "[EXEMPLO] Pergunta 9 do Teste 5 - substituir pela pergunta real",
+      "id": 108,
+      "question": "Quando o condutor tem uma distracção...",
+      "image": "/images/questions/q108.jpg",
       "options": [
-        "Alternativa A (exemplo)",
-        "Alternativa B (exemplo)",
-        "Alternativa C (exemplo)"
+        "demora mais tempo em reagir.",
+        "aumenta inconscientemente a velocidade do veículo.",
+        "deve avisar com as luzes de perigo.",
+        "demora menos tempo em obter as informações necessárias para conduzir com segurança."
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 109,
+      "question": "O que indica o sinal vertical?",
+      "image": "/images/questions/q109.jpg",
+      "options": [
+        "Pré-sinalização de via sem saída à direita.",
+        "Estrada sem saída.",
+        "Pré-sinalização de via sem saída à esquerda."
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 110,
+      "question": "De que modo deve verificar o nível de óleo do motor?",
+      "image": "/images/questions/q110.jpg",
+      "options": [
+        "Com o motor quente.",
+        "Com o motor parado e frio.",
+        "Com o motor ligado."
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 111,
+      "question": "Se pretender inverter o sentido de marcha, deve ter em conta...",
+      "image": "/images/questions/q111.jpg",
+      "options": [
+        "que só é permitido fazê-lo nas rotundas.",
+        "que é proibido fazê-lo em todos os cruzamentos e entroncamentos.",
+        "que a manobra deve ser feita em local e de forma a não prejudicar o trânsito.",
+        "que é proibido fazê-lo dentro das localidades."
       ],
       "correctAnswer": 3
     },
     {
-      "id": 110,
-      "question": "[EXEMPLO] Pergunta 10 do Teste 5 - substituir pela pergunta real",
-      "options": [
-        "Alternativa A (exemplo)",
-        "Alternativa B (exemplo)",
-        "Alternativa C (exemplo)"
-      ],
-      "correctAnswer": 1
-    },
-    {
-      "id": 111,
-      "question": "[EXEMPLO] Pergunta 11 do Teste 5 - substituir pela pergunta real",
-      "options": [
-        "Alternativa A (exemplo)",
-        "Alternativa B (exemplo)",
-        "Alternativa C (exemplo)"
-      ],
-      "correctAnswer": 2
-    },
-    {
       "id": 112,
-      "question": "[EXEMPLO] Pergunta 12 do Teste 5 - substituir pela pergunta real",
+      "question": "O que indica o sinal?",
+      "image": "/images/questions/q112.jpg",
       "options": [
-        "Alternativa A (exemplo)",
-        "Alternativa B (exemplo)",
-        "Alternativa C (exemplo)"
+        "Fim da fila de trânsito à esquerda.",
+        "Fim da fila de trânsito à direita.",
+        "Convergência de filas de trânsito."
       ],
       "correctAnswer": 3
     },
     {
       "id": 113,
-      "question": "[EXEMPLO] Pergunta 13 do Teste 5 - substituir pela pergunta real",
+      "question": "Diante do sinal, é proibido:",
+      "image": "/images/questions/q113.jpg",
       "options": [
-        "Alternativa A (exemplo)",
-        "Alternativa B (exemplo)",
-        "Alternativa C (exemplo)"
-      ],
-      "correctAnswer": 1
-    },
-    {
-      "id": 114,
-      "question": "[EXEMPLO] Pergunta 14 do Teste 5 - substituir pela pergunta real",
-      "options": [
-        "Alternativa A (exemplo)",
-        "Alternativa B (exemplo)",
-        "Alternativa C (exemplo)"
+        "Mudar de direcção para à direita.",
+        "Inverter o sentido de marcha.",
+        "Mudar de direcção para à esquerda."
       ],
       "correctAnswer": 2
     },
     {
-      "id": 115,
-      "question": "[EXEMPLO] Pergunta 15 do Teste 5 - substituir pela pergunta real",
+      "id": 114,
+      "question": "O uso do cinto de segurança nos assentos traseiros...",
+      "image": "/images/questions/q114.jpg",
       "options": [
-        "Alternativa A (exemplo)",
-        "Alternativa B (exemplo)",
-        "Alternativa C (exemplo)"
+        "podem salvar a vida aos seus ocupantes e impedem que eles causem lesões graves aos outros passageiros.",
+        "só são obrigatórios fora das localidades.",
+        "são da exclusiva responsabilidade dos ocupantes, já que num acidente seriam os únicos afectados.",
+        "não é obrigatório, mas é aconselhável."
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 115,
+      "question": "Durante o exame para obter a carta de condução, a responsabilidade pelas contravenções praticadas, é do:",
+      "image": "/images/questions/q115.jpg",
+      "options": [
+        "Instrutor.",
+        "Examinador.",
+        "Examinando."
       ],
       "correctAnswer": 3
     },
     {
       "id": 116,
-      "question": "[EXEMPLO] Pergunta 16 do Teste 5 - substituir pela pergunta real",
+      "question": "Se o condutor que me precede assinala a manobra de mudança de direcção para a direita, posso ultrapassar?",
+      "image": "/images/questions/q116.jpg",
       "options": [
-        "Alternativa A (exemplo)",
-        "Alternativa B (exemplo)",
-        "Alternativa C (exemplo)"
-      ],
-      "correctAnswer": 1
-    },
-    {
-      "id": 117,
-      "question": "[EXEMPLO] Pergunta 17 do Teste 5 - substituir pela pergunta real",
-      "options": [
-        "Alternativa A (exemplo)",
-        "Alternativa B (exemplo)",
-        "Alternativa C (exemplo)"
+        "Sim, pela direita.",
+        "Sim, pela esquerda, certificando-se que o pode fazer sem perigo de acidente.",
+        "Não.",
+        "Sim, pela direita ou pela esquerda, sempre que o veículo não esteja em movimento."
       ],
       "correctAnswer": 2
     },
     {
-      "id": 118,
-      "question": "[EXEMPLO] Pergunta 18 do Teste 5 - substituir pela pergunta real",
+      "id": 117,
+      "question": "O que indica o sinal?",
+      "image": "/images/questions/q117.jpg",
       "options": [
-        "Alternativa A (exemplo)",
-        "Alternativa B (exemplo)",
-        "Alternativa C (exemplo)"
+        "Sentidos obrigatórios possíveis.",
+        "Sentido obrigatório para à direita.",
+        "Sentido obrigatório giratório."
       ],
       "correctAnswer": 3
     },
     {
-      "id": 119,
-      "question": "[EXEMPLO] Pergunta 19 do Teste 5 - substituir pela pergunta real",
+      "id": 118,
+      "question": "Qual é a velocidade instantânea que não devem exceder os condutores de ciclomotores e quadriciclos dentro das localidades?",
+      "image": "/images/questions/q118.jpg",
       "options": [
-        "Alternativa A (exemplo)",
-        "Alternativa B (exemplo)",
-        "Alternativa C (exemplo)"
+        "45 km/h.",
+        "40 km/h.",
+        "50 km/h.",
+        "60 km/h."
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 119,
+      "question": "O feixe luminoso emitido pelas luzes de cruzamento (médios), deve projectar-se no solo:",
+      "image": "/images/questions/q119.jpg",
+      "options": [
+        "E iluminá-lo eficazmente, numa distância não superior a 30 metros.",
+        "E no mínimo, iluminá-lo a 100 metros.",
+        "E iluminá-lo eficazmente, numa distância não superior a 50 metros."
       ],
       "correctAnswer": 1
     },
     {
       "id": 120,
-      "question": "[EXEMPLO] Pergunta 20 do Teste 5 - substituir pela pergunta real",
+      "question": "Que efeitos tem a fadiga na condução?",
+      "image": "/images/questions/q120.jpg",
       "options": [
-        "Alternativa A (exemplo)",
-        "Alternativa B (exemplo)",
-        "Alternativa C (exemplo)"
-      ],
-      "correctAnswer": 2
-    },
-    {
-      "id": 121,
-      "question": "[EXEMPLO] Pergunta 21 do Teste 5 - substituir pela pergunta real",
-      "options": [
-        "Alternativa A (exemplo)",
-        "Alternativa B (exemplo)",
-        "Alternativa C (exemplo)"
+        "Reduz o tempo de reacção do condutor.",
+        "Diminui a sensibilidade ao encandeamento.",
+        "Reduz a capacidade de concentração e a segurança.",
+        "Melhora a atenção do condutor."
       ],
       "correctAnswer": 3
     },
     {
-      "id": 122,
-      "question": "[EXEMPLO] Pergunta 22 do Teste 5 - substituir pela pergunta real",
+      "id": 121,
+      "question": "A condução urbana, caracteriza-se essencialmente:",
+      "image": "/images/questions/q121.jpg",
       "options": [
-        "Alternativa A (exemplo)",
-        "Alternativa B (exemplo)",
-        "Alternativa C (exemplo)"
+        "Por uma grande intensidade de trânsito.",
+        "Pela abundância de sinais luminosos.",
+        "Pela ausência de regras de trânsito.",
+        "Pela pouca presença de peões."
       ],
       "correctAnswer": 1
     },
     {
-      "id": 123,
-      "question": "[EXEMPLO] Pergunta 23 do Teste 5 - substituir pela pergunta real",
+      "id": 122,
+      "question": "Pode transportar bebidas alcoólicas na parte do veículo reservada aos passageiros?",
+      "image": "/images/questions/q122.jpg",
       "options": [
-        "Alternativa A (exemplo)",
-        "Alternativa B (exemplo)",
-        "Alternativa C (exemplo)"
+        "Sim, se o condutor não estiver sob influência de álcool.",
+        "Sim, sempre que o condutor não tome nada de álcool.",
+        "Não, já que é proibido o porte e transporte de bebidas alcoólicas nesta parte do veículo.",
+        "Sim."
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 123,
+      "question": "O sinal de cor amarela e preta, indica:",
+      "image": "/images/questions/q123.jpg",
+      "options": [
+        "Barricada.",
+        "Baia limitadora de altura.",
+        "Baia indicadora de separador físico."
       ],
       "correctAnswer": 2
     },
     {
       "id": 124,
-      "question": "[EXEMPLO] Pergunta 24 do Teste 5 - substituir pela pergunta real",
+      "question": "O que se entende por primeiros socorros?",
+      "image": "/images/questions/q124.jpg",
       "options": [
-        "Alternativa A (exemplo)",
-        "Alternativa B (exemplo)",
-        "Alternativa C (exemplo)"
+        "É a chegada rápida do pessoal especializado ao local da ocorrência do sinistro.",
+        "É o transporte adequado do sinistrado ou doente ao posto médico.",
+        "São os cuidados prestados a uma pessoa que se fere ou adoece de repente, para mantê-la viva e impedir o agravamento da situação.",
+        "São os meios humanos e materiais utilizados para a remoção dos acidentados."
       ],
       "correctAnswer": 3
     },
     {
       "id": 125,
-      "question": "[EXEMPLO] Pergunta 25 do Teste 5 - substituir pela pergunta real",
+      "question": "Para manter a segurança do veículo, devem ser revistos periodicamente:",
+      "image": "/images/questions/q125.jpg",
       "options": [
-        "Alternativa A (exemplo)",
-        "Alternativa B (exemplo)",
-        "Alternativa C (exemplo)"
+        "As luzes, espelhos e o sistema de escape.",
+        "Os pneus, amortecedores e travões.",
+        "A bateria, o filtro de óleo e o do ar.",
+        "O sistema de som."
       ],
-      "correctAnswer": 1
+      "correctAnswer": 2
     }
   ]
 }
